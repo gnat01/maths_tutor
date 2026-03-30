@@ -1,0 +1,1024 @@
+problems:
+- id: cc_001
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Two Dice Outcomes
+  difficulty: medium
+  problem_type: count_all_possibilities
+  prompt: How many ordered outcomes are there when two standard dice are rolled?
+  answer_type: integer
+  correct_answer: 36
+  hint_1: How many outcomes does one die have?
+  hint_2: For each first die result, how many second die results are possible?
+  hint_3: This is a rows-and-columns problem.
+  full_solution: There are 6 choices for the first die and 6 for the second, so 6
+    x 6 = 36 ordered outcomes.
+  skills:
+  - counting
+  - dice
+  - multiplication
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: cc_002
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Order Matters or Not?
+  difficulty: hard
+  problem_type: explain_your_thinking
+  prompt: Is rolling a 2 then a 5 the same as rolling a 5 then a 2? Explain when the
+    answer is yes and when it is no.
+  answer_type: free_text
+  correct_answer: They are different as ordered rolls but the same if you only care
+    about the unordered pair of numbers.
+  hint_1: Ask what exactly is being counted.
+  hint_2: Are we recording first die and second die separately?
+  hint_3: Compare ordered pair versus unordered pair.
+  full_solution: If order matters, (2,5) and (5,2) are different. If we only care
+    that the two numbers were 2 and 5, then they are the same unordered outcome.
+  skills:
+  - counting
+  - order
+  - explanation
+  points: 35
+  reasoning_required: true
+  review_by: auto
+- id: cc_003
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Three-Shirt Choices
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: You have 3 shirts and 4 pairs of shorts. How many outfits can you make?
+  answer_type: integer
+  correct_answer: 12
+  hint_1: Each shirt can go with every pair of shorts.
+  hint_2: Multiply the choices.
+  hint_3: 3 x 4.
+  full_solution: There are 3 x 4 = 12 outfits.
+  skills:
+  - counting
+  - multiplication
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: cc_004
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Ice Cream Choices
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: A shop has 5 flavors and 2 cone types. How many one-scoop orders are possible?
+  answer_type: integer
+  correct_answer: 10
+  hint_1: For each flavor there are 2 cone choices.
+  hint_2: Multiply 5 and 2.
+  hint_3: Count by rows if needed.
+  full_solution: There are 5 x 2 = 10 one-scoop orders.
+  skills:
+  - counting
+  - multiplication
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: cc_005
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Coin Toss Strings
+  difficulty: medium
+  problem_type: count_all_possibilities
+  prompt: How many different results are possible when 3 coins are tossed?
+  answer_type: integer
+  correct_answer: 8
+  hint_1: Each coin has 2 choices.
+  hint_2: Multiply 2 x 2 x 2.
+  hint_3: Or list them.
+  full_solution: There are 2 choices for each of 3 tosses, so 2 x 2 x 2 = 8 outcomes.
+  skills:
+  - counting
+  - powers_of_two
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: cc_006
+  topic: counting_and_combinatorics
+  module: module_01
+  title: One Digit Repeats Allowed
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: How many 2-digit numbers can you make using digits 1, 2, and 3 if repeats
+    are allowed?
+  answer_type: integer
+  correct_answer: 9
+  hint_1: 3 choices for the tens place.
+  hint_2: 3 choices for the ones place.
+  hint_3: Multiply.
+  full_solution: There are 3 choices for each place, so 3 x 3 = 9 numbers.
+  skills:
+  - counting
+  - place_value
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: cc_007
+  topic: counting_and_combinatorics
+  module: module_01
+  title: One Digit No Repeats
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: How many 2-digit numbers can you make using digits 1, 2, and 3 if repeats
+    are not allowed?
+  answer_type: integer
+  correct_answer: 6
+  hint_1: Choose the first digit.
+  hint_2: Then fewer choices remain.
+  hint_3: 3 x 2.
+  full_solution: There are 3 choices for the first place and then 2 for the second,
+    so 3 x 2 = 6 numbers.
+  skills:
+  - counting
+  - permutations
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: cc_008
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Explain Why Repeats Change the Count
+  difficulty: medium
+  problem_type: explain_your_thinking
+  prompt: Explain why allowing repeated digits gives more possible numbers than not
+    allowing repeats.
+  answer_type: free_text
+  correct_answer: Because when repeats are allowed, each position keeps all its choices,
+    but without repeats some choices get used up.
+  hint_1: Compare second-place choices in the two cases.
+  hint_2: What happens after the first choice is made?
+  hint_3: Fewer choices remain without repeats.
+  full_solution: If repeats are allowed, each place always has the full set of choices.
+    Without repeats, once a digit is used, it cannot be used again, so later places
+    have fewer options.
+  skills:
+  - counting
+  - explanation
+  points: 30
+  reasoning_required: true
+  review_by: auto
+- id: cc_009
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Handshakes of Two
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: If 2 children shake hands with each other once, how many handshakes happen?
+  answer_type: integer
+  correct_answer: 1
+  hint_1: There is only one pair.
+  hint_2: A handshake uses both children together.
+  hint_3: Count pairs.
+  full_solution: With 2 children there is only 1 pair, so 1 handshake happens.
+  skills:
+  - pairs
+  - counting
+  points: 10
+  reasoning_required: false
+  review_by: auto
+- id: cc_010
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Handshakes of Four
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: If 4 children each shake hands with every other child once, how many handshakes
+    happen?
+  answer_type: integer
+  correct_answer: 6
+  hint_1: Count the pairs.
+  hint_2: Child 1 has 3 handshakes, but then be careful not to double count.
+  hint_3: List the pairs if needed.
+  full_solution: The pairs are AB, AC, AD, BC, BD, and CD, so there are 6 handshakes.
+  skills:
+  - pairs
+  - counting
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: cc_011
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Pizza Topping Choices
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: A pizza shop lets you choose 1 base from 2 types and 1 topping from 5 types.
+    How many pizzas can you choose?
+  answer_type: integer
+  correct_answer: 10
+  hint_1: For each base, all toppings are possible.
+  hint_2: Multiply 2 and 5.
+  hint_3: Think rows and columns.
+  full_solution: There are 2 x 5 = 10 possible pizzas.
+  skills:
+  - counting
+  - multiplication
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: cc_012
+  topic: counting_and_combinatorics
+  module: module_01
+  title: One Sock From a Drawer
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: A drawer has 4 red socks and 3 blue socks. How many different single-sock
+    picks are possible if we only care about color?
+  answer_type: integer
+  correct_answer: 2
+  hint_1: Do we care which exact red sock?
+  hint_2: Only color matters.
+  hint_3: Count colors.
+  full_solution: If only color matters, the possible picks are red or blue, so there
+    are 2 possibilities.
+  skills:
+  - classification
+  - counting
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: cc_013
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Exact Socks Matter
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: A drawer has 4 red socks and 3 blue socks. How many different single-sock
+    picks are possible if every sock is counted as different?
+  answer_type: integer
+  correct_answer: 7
+  hint_1: Count all socks.
+  hint_2: 4 + 3.
+  hint_3: Finish.
+  full_solution: If every sock is different, there are 4 + 3 = 7 possible picks.
+  skills:
+  - counting
+  - classification
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: cc_014
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Explain Same or Different Outcomes
+  difficulty: hard
+  problem_type: explain_your_thinking
+  prompt: Explain why drawing red then blue is different from blue then red if order
+    matters, but not if order does not matter.
+  answer_type: free_text
+  correct_answer: Because order records the sequence, while unordered counting only
+    cares which colors were chosen.
+  hint_1: Ask what information is being kept.
+  hint_2: Sequence versus group.
+  hint_3: Compare RB with BR.
+  full_solution: In ordered counting, RB and BR are different because the first draw
+    is different. In unordered counting, both mean one red and one blue, so they are
+    the same result.
+  skills:
+  - order
+  - explanation
+  points: 35
+  reasoning_required: true
+  review_by: auto
+- id: cc_015
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Paths on a Grid
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: Starting at the top-left corner of a 2 by 2 grid of squares, how many shortest
+    paths are there to the bottom-right corner if you can only move right or down?
+  answer_type: integer
+  correct_answer: 6
+  hint_1: You need 2 rights and 2 downs.
+  hint_2: Count different orders of R, R, D, D.
+  hint_3: List them if needed.
+  full_solution: The shortest paths are the different orders of R, R, D, D. There
+    are 6 such paths.
+  skills:
+  - counting
+  - grid_paths
+  points: 25
+  reasoning_required: false
+  review_by: auto
+- id: cc_016
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Two-Letter Codes
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: How many 2-letter codes can you make from A, B, and C if letters can repeat?
+  answer_type: integer
+  correct_answer: 9
+  hint_1: 3 choices for each spot.
+  hint_2: Multiply 3 x 3.
+  hint_3: Or list them.
+  full_solution: There are 3 choices for each of 2 places, so 9 codes.
+  skills:
+  - counting
+  - codes
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: cc_017
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Two-Letter Codes No Repeats
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: How many 2-letter codes can you make from A, B, and C if letters cannot
+    repeat?
+  answer_type: integer
+  correct_answer: 6
+  hint_1: 3 choices first, then 2.
+  hint_2: Multiply 3 x 2.
+  hint_3: Order matters in a code.
+  full_solution: There are 3 choices for the first letter and 2 for the second, so
+    6 codes.
+  skills:
+  - counting
+  - permutations
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: cc_018
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Explain Why AB and BA Differ
+  difficulty: medium
+  problem_type: explain_your_thinking
+  prompt: In a 2-letter code, explain why AB and BA count as two different codes.
+  answer_type: free_text
+  correct_answer: Because the first position and second position matter, so swapping
+    letters changes the code.
+  hint_1: Think about positions.
+  hint_2: Is the first letter the same?
+  hint_3: Codes care about order.
+  full_solution: AB and BA are different because the letters are in different positions.
+    In codes, position matters.
+  skills:
+  - order
+  - explanation
+  points: 25
+  reasoning_required: true
+  review_by: auto
+- id: cc_019
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Number of Pairs
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: How many pairs can you make from 5 children if each pair has 2 children?
+  answer_type: integer
+  correct_answer: 10
+  hint_1: List partners for one child.
+  hint_2: Then avoid double counting.
+  hint_3: Or list all pairs.
+  full_solution: The pairs are AB, AC, AD, AE, BC, BD, BE, CD, CE, and DE, so there
+    are 10 pairs.
+  skills:
+  - pairs
+  - counting
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: cc_020
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Sandwich Builder
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: A sandwich uses 1 bread type from 3 choices, 1 filling from 4 choices, and
+    1 sauce from 2 choices. How many sandwiches are possible?
+  answer_type: integer
+  correct_answer: 24
+  hint_1: Multiply all independent choices.
+  hint_2: 3 x 4 x 2.
+  hint_3: Finish.
+  full_solution: There are 3 x 4 x 2 = 24 sandwich choices.
+  skills:
+  - counting
+  - multiplication
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: cc_021
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Dice Sum Seven Pairs
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: How many ordered pairs of dice rolls give a sum of 7?
+  answer_type: integer
+  correct_answer: 6
+  hint_1: List them.
+  hint_2: Start with 1 + 6.
+  hint_3: Keep order in mind.
+  full_solution: The ordered pairs are (1,6), (2,5), (3,4), (4,3), (5,2), and (6,1),
+    so there are 6.
+  skills:
+  - counting
+  - dice
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: cc_022
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Dice Sum Seven Unordered
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: How many unordered pairs of dice results give a sum of 7?
+  answer_type: integer
+  correct_answer: 3
+  hint_1: Pair mirror images together.
+  hint_2: (1,6) and (6,1) become one unordered pair.
+  hint_3: List the distinct pairs.
+  full_solution: The unordered pairs are {1,6}, {2,5}, and {3,4}, so there are 3.
+  skills:
+  - counting
+  - order
+  points: 25
+  reasoning_required: false
+  review_by: auto
+- id: cc_023
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Explain Ordered and Unordered Dice
+  difficulty: hard
+  problem_type: explain_your_thinking
+  prompt: Explain why there are more ordered dice outcomes than unordered ones.
+  answer_type: free_text
+  correct_answer: Because in ordered outcomes, switching positions usually creates
+    a new result, while unordered outcomes group those together.
+  hint_1: Compare (2,5) and (5,2).
+  hint_2: Does order create new cases?
+  hint_3: Think grouping.
+  full_solution: Ordered counting treats first die and second die separately, so (2,5)
+    and (5,2) differ. Unordered counting only cares about the set of numbers, so those
+    two are merged.
+  skills:
+  - order
+  - explanation
+  points: 35
+  reasoning_required: true
+  review_by: auto
+- id: cc_024
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Flag Maker
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: A flag has 3 stripes. Each stripe can be red or blue. How many flags are
+    possible?
+  answer_type: integer
+  correct_answer: 8
+  hint_1: Each stripe has 2 choices.
+  hint_2: There are 3 stripes.
+  hint_3: Multiply.
+  full_solution: There are 2 x 2 x 2 = 8 possible flags.
+  skills:
+  - counting
+  - powers_of_two
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: cc_025
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Stair Jumps
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: You climb 3 stairs by taking either 1 step or 2 steps at a time. How many
+    different ways can you do it?
+  answer_type: integer
+  correct_answer: 3
+  hint_1: List the step patterns.
+  hint_2: 1+1+1 is one way.
+  hint_3: Also try using one 2-step move.
+  full_solution: The ways are 1+1+1, 1+2, and 2+1, so there are 3 ways.
+  skills:
+  - counting
+  - sequences
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: cc_026
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Four Stair Jumps
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: You climb 4 stairs by taking either 1 step or 2 steps at a time. How many
+    different ways can you do it?
+  answer_type: integer
+  correct_answer: 5
+  hint_1: List them carefully.
+  hint_2: Patterns with no 2s, one 2, or two 2s.
+  hint_3: Order matters.
+  full_solution: The ways are 1+1+1+1, 1+1+2, 1+2+1, 2+1+1, and 2+2, so there are
+    5 ways.
+  skills:
+  - counting
+  - sequences
+  points: 25
+  reasoning_required: false
+  review_by: auto
+- id: cc_027
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Explain Why 1+2 and 2+1 Differ Here
+  difficulty: medium
+  problem_type: explain_your_thinking
+  prompt: In the stair problem, explain why 1+2 and 2+1 count as different ways.
+  answer_type: free_text
+  correct_answer: Because the order of moves is different, so the path of the climb
+    is different.
+  hint_1: Think about what happens first.
+  hint_2: Does the climber land in the same places in the same order?
+  hint_3: Sequence matters.
+  full_solution: If you do 1+2, you land on stair 1 first. If you do 2+1, you land
+    on stair 2 first. These are different sequences of moves.
+  skills:
+  - order
+  - explanation
+  points: 25
+  reasoning_required: true
+  review_by: auto
+- id: cc_028
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Bead Necklace Start
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: How many 2-bead strings can you make with colors red, blue, and green if
+    beads can repeat and order matters?
+  answer_type: integer
+  correct_answer: 9
+  hint_1: 3 choices first bead, 3 choices second bead.
+  hint_2: Multiply.
+  hint_3: 3 x 3.
+  full_solution: There are 3 x 3 = 9 strings.
+  skills:
+  - counting
+  - colors
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: cc_029
+  topic: counting_and_combinatorics
+  module: module_01
+  title: One Repeated Pair
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: How many 3-letter words can you make from A and B if letters may repeat?
+  answer_type: integer
+  correct_answer: 8
+  hint_1: Each spot has 2 choices.
+  hint_2: There are 3 spots.
+  hint_3: Multiply 2 x 2 x 2.
+  full_solution: There are 2 choices for each of 3 positions, so 8 words.
+  skills:
+  - counting
+  - binary_patterns
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: cc_030
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Seat Two Children
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: Two chairs are in a row. How many ways can Anna and Ben sit in them?
+  answer_type: integer
+  correct_answer: 2
+  hint_1: List the seatings.
+  hint_2: AB and BA.
+  hint_3: Done.
+  full_solution: The seatings are Anna-Ben and Ben-Anna, so there are 2 ways.
+  skills:
+  - order
+  - permutations
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: cc_031
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Seat Three Children
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: Three chairs are in a row. How many ways can Anna, Ben, and Cara sit in
+    them?
+  answer_type: integer
+  correct_answer: 6
+  hint_1: 3 choices for the first chair.
+  hint_2: Then 2, then 1.
+  hint_3: Multiply.
+  full_solution: There are 3 x 2 x 1 = 6 seatings.
+  skills:
+  - order
+  - permutations
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: cc_032
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Explain Why Seating Uses Order
+  difficulty: medium
+  problem_type: explain_your_thinking
+  prompt: Explain why seating children in a row is an order problem.
+  answer_type: free_text
+  correct_answer: Because who sits first, second, and third matters, so changing positions
+    changes the arrangement.
+  hint_1: Think about positions.
+  hint_2: Does swapping two children change the picture?
+  hint_3: Rows care about left and right.
+  full_solution: In a row, each seat is a different position. If two children swap
+    seats, the arrangement changes, so order matters.
+  skills:
+  - order
+  - explanation
+  points: 25
+  reasoning_required: true
+  review_by: auto
+- id: cc_033
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Choose a Team of One
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: How many ways can you choose 1 captain from 6 children?
+  answer_type: integer
+  correct_answer: 6
+  hint_1: One captain means one child.
+  hint_2: Count the children.
+  hint_3: Done.
+  full_solution: Any of the 6 children can be captain, so there are 6 ways.
+  skills:
+  - selection
+  - counting
+  points: 10
+  reasoning_required: false
+  review_by: auto
+- id: cc_034
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Choose a Pair to Lead
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: How many different pairs can be chosen from 4 children?
+  answer_type: integer
+  correct_answer: 6
+  hint_1: List the pairs.
+  hint_2: AB, AC, AD, BC, BD, CD.
+  hint_3: Count them.
+  full_solution: The pairs are AB, AC, AD, BC, BD, and CD, so there are 6.
+  skills:
+  - selection
+  - pairs
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: cc_035
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Explain Why a Team is Not a Row
+  difficulty: medium
+  problem_type: explain_your_thinking
+  prompt: Explain why choosing a team of 2 is not the same kind of problem as arranging
+    2 children in a row.
+  answer_type: free_text
+  correct_answer: Because a team only cares who is chosen, while a row also cares
+    where each person sits.
+  hint_1: Team versus positions.
+  hint_2: Does left-right matter in a team?
+  hint_3: Compare AB with BA.
+  full_solution: A team of AB is the same as BA because the same two people are chosen.
+    But arranging AB and BA in a row gives different seat orders.
+  skills:
+  - selection
+  - order
+  - explanation
+  points: 30
+  reasoning_required: true
+  review_by: auto
+- id: cc_036
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Menu Choices
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: A meal has 2 drink choices, 3 main choices, and 2 dessert choices. How many
+    meals are possible?
+  answer_type: integer
+  correct_answer: 12
+  hint_1: Multiply the choice counts.
+  hint_2: 2 x 3 x 2.
+  hint_3: Finish.
+  full_solution: There are 2 x 3 x 2 = 12 meals.
+  skills:
+  - counting
+  - multiplication
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: cc_037
+  topic: counting_and_combinatorics
+  module: module_01
+  title: School Bag Combos
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: There are 4 notebooks and 5 pencil cases. How many notebook-pencil case
+    pairs can be made?
+  answer_type: integer
+  correct_answer: 20
+  hint_1: Each notebook can go with each pencil case.
+  hint_2: Multiply 4 x 5.
+  hint_3: Finish.
+  full_solution: There are 4 x 5 = 20 pairs.
+  skills:
+  - counting
+  - multiplication
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: cc_038
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Three Dice Possibilities
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: How many ordered outcomes are possible when 3 standard dice are rolled?
+  answer_type: integer
+  correct_answer: 216
+  hint_1: Each die has 6 choices.
+  hint_2: Multiply 6 x 6 x 6.
+  hint_3: Finish carefully.
+  full_solution: There are 6 choices for each of 3 dice, so 6 x 6 x 6 = 216 ordered
+    outcomes.
+  skills:
+  - counting
+  - dice
+  points: 25
+  reasoning_required: false
+  review_by: auto
+- id: cc_039
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Explain a Tree Diagram Idea
+  difficulty: medium
+  problem_type: explain_your_thinking
+  prompt: Explain why a tree diagram helps when there are several stages of choices.
+  answer_type: free_text
+  correct_answer: Because it shows each choice branching into the next choices, so
+    no cases are missed or counted twice.
+  hint_1: Think about branching paths.
+  hint_2: One stage leads to another.
+  hint_3: It organizes the cases.
+  full_solution: A tree diagram shows each first choice, then all next choices from
+    it. This helps us count every possibility clearly and avoid missing or double
+    counting cases.
+  skills:
+  - tree_diagrams
+  - explanation
+  points: 25
+  reasoning_required: true
+  review_by: auto
+- id: cc_040
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Four-Letter Binary String
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: How many 4-letter strings can you make using only A and B?
+  answer_type: integer
+  correct_answer: 16
+  hint_1: 2 choices for each spot.
+  hint_2: There are 4 spots.
+  hint_3: Multiply 2 x 2 x 2 x 2.
+  full_solution: There are 2^4 = 16 strings.
+  skills:
+  - counting
+  - patterns
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: cc_041
+  topic: counting_and_combinatorics
+  module: module_01
+  title: More Outfit Choices
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: You have 2 hats, 3 shirts, and 2 pairs of shoes. How many full outfits can
+    you make?
+  answer_type: integer
+  correct_answer: 12
+  hint_1: Multiply all independent choices.
+  hint_2: 2 x 3 x 2.
+  hint_3: Finish.
+  full_solution: There are 2 x 3 x 2 = 12 outfits.
+  skills:
+  - counting
+  - multiplication
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: cc_042
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Build Numbers from Digits
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: How many 3-digit numbers can you make from digits 1, 2, and 3 if repeats
+    are allowed?
+  answer_type: integer
+  correct_answer: 27
+  hint_1: 3 choices for each place.
+  hint_2: There are 3 places.
+  hint_3: Multiply.
+  full_solution: There are 3 x 3 x 3 = 27 such numbers.
+  skills:
+  - counting
+  - place_value
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: cc_043
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Build Numbers No Repeats
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: How many 3-digit numbers can you make from digits 1, 2, and 3 if repeats
+    are not allowed?
+  answer_type: integer
+  correct_answer: 6
+  hint_1: 3 choices first, 2 second, 1 third.
+  hint_2: Multiply.
+  hint_3: Finish.
+  full_solution: There are 3 x 2 x 1 = 6 such numbers.
+  skills:
+  - counting
+  - permutations
+  points: 25
+  reasoning_required: false
+  review_by: auto
+- id: cc_044
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Explain Why the Number Drops Without Repeats
+  difficulty: medium
+  problem_type: explain_your_thinking
+  prompt: Explain why the count of 3-digit numbers drops so much when repeats are
+    not allowed.
+  answer_type: free_text
+  correct_answer: Because each time a digit is used, it cannot be used again, so there
+    are fewer and fewer choices left.
+  hint_1: Look at the first, second, and third places.
+  hint_2: Do all places still have 3 choices?
+  hint_3: Choices get used up.
+  full_solution: With repeats allowed, each place has 3 choices. Without repeats,
+    after choosing one digit there are only 2 left, then only 1 left, so the total
+    falls.
+  skills:
+  - counting
+  - explanation
+  points: 30
+  reasoning_required: true
+  review_by: auto
+- id: cc_045
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Red Blue Green Path
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: A robot makes 2 moves. Each move can be red, blue, or green. How many different
+    2-move color patterns are possible?
+  answer_type: integer
+  correct_answer: 9
+  hint_1: 3 choices each move.
+  hint_2: Multiply 3 x 3.
+  hint_3: Finish.
+  full_solution: There are 3 choices for the first move and 3 for the second, so 9
+    patterns.
+  skills:
+  - counting
+  - patterns
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: cc_046
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Count Corner Rectangles
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: On a 2 by 1 grid of squares, how many rectangles are there in total?
+  answer_type: integer
+  correct_answer: 3
+  hint_1: Count small rectangles first.
+  hint_2: Then the large one covering both squares.
+  hint_3: Add them.
+  full_solution: There are 2 small unit rectangles and 1 large rectangle covering
+    both, so 3 in total.
+  skills:
+  - geometry_counting
+  - structure
+  points: 25
+  reasoning_required: false
+  review_by: auto
+- id: cc_047
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Explain Why Listing Helps
+  difficulty: easy
+  problem_type: explain_your_thinking
+  prompt: Explain why carefully listing cases can be a good counting strategy.
+  answer_type: free_text
+  correct_answer: Because listing in an organized way helps make sure no cases are
+    missed or counted twice.
+  hint_1: Think about missing cases.
+  hint_2: Think about double counting too.
+  hint_3: Organized lists help.
+  full_solution: A good list keeps the cases neat and complete. That helps us avoid
+    leaving out possibilities or counting the same one twice.
+  skills:
+  - strategy
+  - explanation
+  points: 20
+  reasoning_required: true
+  review_by: auto
+- id: cc_048
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Red and Blue Flags Again
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: A flag has 4 stripes and each stripe is either red or blue. How many flags
+    are possible?
+  answer_type: integer
+  correct_answer: 16
+  hint_1: 2 choices per stripe.
+  hint_2: There are 4 stripes.
+  hint_3: Multiply.
+  full_solution: There are 2 x 2 x 2 x 2 = 16 possible flags.
+  skills:
+  - counting
+  - powers_of_two
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: cc_049
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Three Topping Stack
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: A burger uses 1 bun type from 2 choices, 1 patty from 3 choices, 1 cheese
+    from 2 choices, and 1 sauce from 3 choices. How many burgers are possible?
+  answer_type: integer
+  correct_answer: 36
+  hint_1: Multiply all choice counts.
+  hint_2: 2 x 3 x 2 x 3.
+  hint_3: Finish carefully.
+  full_solution: There are 2 x 3 x 2 x 3 = 36 possible burgers.
+  skills:
+  - counting
+  - multiplication
+  points: 25
+  reasoning_required: false
+  review_by: auto
+- id: cc_050
+  topic: counting_and_combinatorics
+  module: module_01
+  title: Explain the Multiplication Principle
+  difficulty: hard
+  problem_type: explain_your_thinking
+  prompt: Explain in your own words why we multiply when one choice is followed by
+    another independent choice.
+  answer_type: free_text
+  correct_answer: Because each first choice can be paired with every second choice,
+    so the total is groups of equal size added repeatedly.
+  hint_1: Imagine rows and columns.
+  hint_2: Each first choice leads to a full set of second choices.
+  hint_3: Repeated addition becomes multiplication.
+  full_solution: If there are 3 first choices and each one has 4 second choices, that
+    makes 4 + 4 + 4 possibilities, which is 3 x 4. That is why multiplication works
+    for independent stages of choice.
+  skills:
+  - counting
+  - reasoning
+  - multiplication_principle
+  points: 40
+  reasoning_required: true
+  review_by: auto

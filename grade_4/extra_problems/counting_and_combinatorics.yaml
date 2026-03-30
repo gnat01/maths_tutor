@@ -1,0 +1,19 @@
+problems:
+- id: cc_extra_001
+  topic: counting_and_combinatorics
+  module: extra_problems
+  title: Extra Counting Template
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: Replace this with your own counting or combinatorics problem.
+  answer_type: integer
+  correct_answer: 0
+  hint_1: First gentle hint.
+  hint_2: Stronger hint.
+  hint_3: Final hint before solution.
+  full_solution: Replace this with a clear full solution.
+  skills:
+  - counting
+  points: 20
+  reasoning_required: false
+  review_by: auto

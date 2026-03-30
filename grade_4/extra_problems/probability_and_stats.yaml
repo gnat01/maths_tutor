@@ -1,0 +1,19 @@
+problems:
+- id: ps_extra_001
+  topic: probability_and_stats
+  module: extra_problems
+  title: Extra Probability Template
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: Replace this with your own probability or statistics problem.
+  answer_type: fraction
+  correct_answer: 1/2
+  hint_1: First gentle hint.
+  hint_2: Stronger hint.
+  hint_3: Final hint before solution.
+  full_solution: Replace this with a clear full solution.
+  skills:
+  - probability
+  points: 20
+  reasoning_required: false
+  review_by: auto

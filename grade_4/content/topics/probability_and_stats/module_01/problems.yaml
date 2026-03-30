@@ -1,0 +1,1033 @@
+problems:
+- id: ps_001
+  topic: probability_and_stats
+  module: module_01
+  title: Probability of Doubles
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: When two standard dice are rolled, what is the probability of getting doubles?
+  answer_type: fraction
+  correct_answer: 1/6
+  hint_1: How many total ordered outcomes are there?
+  hint_2: How many doubles are possible?
+  hint_3: List them if needed.
+  full_solution: There are 36 ordered outcomes. Doubles are (1,1), (2,2), ..., (6,6),
+    so 6 outcomes. Probability = 6/36 = 1/6.
+  skills:
+  - probability
+  - dice
+  - fractions
+  points: 25
+  reasoning_required: false
+  review_by: auto
+- id: ps_002
+  topic: probability_and_stats
+  module: module_01
+  title: Fair or Unfair Game?
+  difficulty: hard
+  problem_type: explain_your_thinking
+  prompt: Game A wins if you roll a sum of 7 with two dice. Game B wins if you roll
+    a sum of 8. Is the game fair if one player gets A and the other gets B? Explain.
+  answer_type: free_text
+  correct_answer: No. A sum of 7 is more likely than a sum of 8, so the game is unfair.
+  hint_1: Count the pairs making 7.
+  hint_2: Count the pairs making 8.
+  hint_3: Compare the counts, not just the sums.
+  full_solution: Sum 7 has 6 ordered outcomes. Sum 8 has 5 ordered outcomes. So the
+    player aiming for 7 has the better chance, and the game is unfair.
+  skills:
+  - probability
+  - fair_games
+  - explanation
+  points: 40
+  reasoning_required: true
+  review_by: auto
+- id: ps_003
+  topic: probability_and_stats
+  module: module_01
+  title: Heads on One Toss
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is the probability of getting heads when a fair coin is tossed once?
+  answer_type: fraction
+  correct_answer: 1/2
+  hint_1: There are two equally likely outcomes.
+  hint_2: One of them is heads.
+  hint_3: Write favorable over total.
+  full_solution: The outcomes are heads and tails. One favorable outcome out of 2
+    gives probability 1/2.
+  skills:
+  - probability
+  - fractions
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: ps_004
+  topic: probability_and_stats
+  module: module_01
+  title: Tail on One Toss
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is the probability of getting tails when a fair coin is tossed once?
+  answer_type: fraction
+  correct_answer: 1/2
+  hint_1: A fair coin has two equally likely outcomes.
+  hint_2: Tails is one of them.
+  hint_3: Write the fraction.
+  full_solution: Tails is 1 favorable outcome out of 2 total outcomes, so the probability
+    is 1/2.
+  skills:
+  - probability
+  - fractions
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: ps_005
+  topic: probability_and_stats
+  module: module_01
+  title: Even Number on a Die
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is the probability of rolling an even number on a fair six-sided die?
+  answer_type: fraction
+  correct_answer: 1/2
+  hint_1: Which faces are even?
+  hint_2: Count favorable outcomes.
+  hint_3: Compare with 6 total faces.
+  full_solution: The even faces are 2, 4, and 6, so there are 3 favorable outcomes
+    out of 6. That is 3/6 = 1/2.
+  skills:
+  - probability
+  - fractions
+  - dice
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: ps_006
+  topic: probability_and_stats
+  module: module_01
+  title: Prime Number on a Die
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is the probability of rolling a prime number on a fair six-sided die?
+  answer_type: fraction
+  correct_answer: 1/2
+  hint_1: Which faces are prime?
+  hint_2: Count them.
+  hint_3: Divide by 6.
+  full_solution: The prime faces are 2, 3, and 5. That is 3 out of 6 outcomes, so
+    the probability is 1/2.
+  skills:
+  - probability
+  - number_theory
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: ps_007
+  topic: probability_and_stats
+  module: module_01
+  title: More Than Four on a Die
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is the probability of rolling a number greater than 4 on a fair die?
+  answer_type: fraction
+  correct_answer: 1/3
+  hint_1: Which results are greater than 4?
+  hint_2: Count them.
+  hint_3: Divide by 6.
+  full_solution: The results greater than 4 are 5 and 6, so there are 2 favorable
+    outcomes out of 6. That is 2/6 = 1/3.
+  skills:
+  - probability
+  - fractions
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: ps_008
+  topic: probability_and_stats
+  module: module_01
+  title: Red Marble Chance
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: A bag has 3 red marbles and 2 blue marbles. What is the probability of drawing
+    a red marble?
+  answer_type: fraction
+  correct_answer: 3/5
+  hint_1: Count total marbles.
+  hint_2: Count red marbles.
+  hint_3: Favorable over total.
+  full_solution: There are 5 marbles in total and 3 are red, so the probability is
+    3/5.
+  skills:
+  - probability
+  - fractions
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: ps_009
+  topic: probability_and_stats
+  module: module_01
+  title: Blue Marble Chance
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: A bag has 3 red marbles and 2 blue marbles. What is the probability of drawing
+    a blue marble?
+  answer_type: fraction
+  correct_answer: 2/5
+  hint_1: Total marbles?
+  hint_2: Blue marbles?
+  hint_3: Favorable over total.
+  full_solution: There are 2 blue marbles out of 5 total, so the probability is 2/5.
+  skills:
+  - probability
+  - fractions
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: ps_010
+  topic: probability_and_stats
+  module: module_01
+  title: Not Red
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: A bag has 4 red marbles and 6 green marbles. What is the probability of
+    not drawing red?
+  answer_type: fraction
+  correct_answer: 3/5
+  hint_1: Not red means green here.
+  hint_2: Count green marbles.
+  hint_3: Compare with total marbles.
+  full_solution: There are 6 green marbles out of 10 total, so the probability of
+    not red is 6/10 = 3/5.
+  skills:
+  - probability
+  - complements
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: ps_011
+  topic: probability_and_stats
+  module: module_01
+  title: Sum of Two Dice Is 2
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is the probability that two fair dice have sum 2?
+  answer_type: fraction
+  correct_answer: 1/36
+  hint_1: List the outcomes making sum 2.
+  hint_2: How many total ordered outcomes are there?
+  hint_3: Favorable over total.
+  full_solution: Only (1,1) gives sum 2. There are 36 total ordered outcomes, so the
+    probability is 1/36.
+  skills:
+  - probability
+  - dice
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: ps_012
+  topic: probability_and_stats
+  module: module_01
+  title: Sum of Two Dice Is 12
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is the probability that two fair dice have sum 12?
+  answer_type: fraction
+  correct_answer: 1/36
+  hint_1: Which outcome makes 12?
+  hint_2: Only one ordered pair.
+  hint_3: Divide by 36.
+  full_solution: Only (6,6) gives sum 12, so the probability is 1/36.
+  skills:
+  - probability
+  - dice
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: ps_013
+  topic: probability_and_stats
+  module: module_01
+  title: Sum Less Than 5
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: What is the probability that two fair dice have a sum less than 5?
+  answer_type: fraction
+  correct_answer: 1/6
+  hint_1: Sums less than 5 are 2, 3, and 4.
+  hint_2: Count the ordered pairs for each sum.
+  hint_3: Add the favorable counts.
+  full_solution: Sum 2 has 1 outcome, sum 3 has 2, and sum 4 has 3. That makes 6 favorable
+    outcomes out of 36, so the probability is 6/36 = 1/6.
+  skills:
+  - probability
+  - dice
+  - counting
+  points: 25
+  reasoning_required: false
+  review_by: auto
+- id: ps_014
+  topic: probability_and_stats
+  module: module_01
+  title: More Likely 6 or 7?
+  difficulty: medium
+  problem_type: explain_your_thinking
+  prompt: With two dice, is a sum of 6 or a sum of 7 more likely? Explain.
+  answer_type: free_text
+  correct_answer: A sum of 7 is more likely because it has more ordered outcomes.
+  hint_1: Count pairs for 6.
+  hint_2: Count pairs for 7.
+  hint_3: Compare the counts.
+  full_solution: Sum 6 has 5 ordered outcomes, while sum 7 has 6 ordered outcomes.
+    So sum 7 is more likely.
+  skills:
+  - probability
+  - explanation
+  - dice
+  points: 30
+  reasoning_required: true
+  review_by: auto
+- id: ps_015
+  topic: probability_and_stats
+  module: module_01
+  title: Spinner Thirds
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: 'A spinner is split into 3 equal sections: red, blue, and yellow. What is
+    the probability of landing on blue?'
+  answer_type: fraction
+  correct_answer: 1/3
+  hint_1: Equal sections mean equal chances.
+  hint_2: One blue section out of 3.
+  hint_3: Write the fraction.
+  full_solution: There is 1 blue section out of 3 equal sections, so the probability
+    is 1/3.
+  skills:
+  - probability
+  - fractions
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: ps_016
+  topic: probability_and_stats
+  module: module_01
+  title: Spinner Two Reds
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: A spinner has 8 equal sections. 2 are red. What is the probability of landing
+    on red?
+  answer_type: fraction
+  correct_answer: 1/4
+  hint_1: Favorable over total.
+  hint_2: 2 out of 8.
+  hint_3: Simplify.
+  full_solution: The probability is 2/8 = 1/4.
+  skills:
+  - probability
+  - fractions
+  - simplification
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: ps_017
+  topic: probability_and_stats
+  module: module_01
+  title: Certain Event
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is the probability of rolling a number less than 7 on a fair six-sided
+    die?
+  answer_type: integer
+  correct_answer: 1
+  hint_1: Which die faces are less than 7?
+  hint_2: All of them.
+  hint_3: Certain event.
+  full_solution: All 6 outcomes are less than 7, so the probability is 6/6 = 1.
+  skills:
+  - probability
+  - certain_impossible
+  points: 10
+  reasoning_required: false
+  review_by: auto
+- id: ps_018
+  topic: probability_and_stats
+  module: module_01
+  title: Impossible Event
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is the probability of rolling a 7 on a fair six-sided die?
+  answer_type: integer
+  correct_answer: 0
+  hint_1: Is 7 a face on the die?
+  hint_2: No favorable outcomes.
+  hint_3: Impossible event.
+  full_solution: A standard die has no face 7, so the probability is 0.
+  skills:
+  - probability
+  - certain_impossible
+  points: 10
+  reasoning_required: false
+  review_by: auto
+- id: ps_019
+  topic: probability_and_stats
+  module: module_01
+  title: Explain Probability Zero and One
+  difficulty: medium
+  problem_type: explain_your_thinking
+  prompt: Explain what it means when a probability is 0 and what it means when a probability
+    is 1.
+  answer_type: free_text
+  correct_answer: Probability 0 means impossible and probability 1 means certain.
+  hint_1: Think impossible.
+  hint_2: Think guaranteed.
+  hint_3: Use simple language.
+  full_solution: A probability of 0 means an event cannot happen. A probability of
+    1 means the event must happen.
+  skills:
+  - probability
+  - explanation
+  points: 25
+  reasoning_required: true
+  review_by: auto
+- id: ps_020
+  topic: probability_and_stats
+  module: module_01
+  title: Average of Three Numbers
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is the average of 4, 7, and 10?
+  answer_type: integer
+  correct_answer: 7
+  hint_1: Add the numbers.
+  hint_2: Then divide by how many numbers there are.
+  hint_3: Finish.
+  full_solution: 4 + 7 + 10 = 21, and 21 divided by 3 is 7.
+  skills:
+  - statistics
+  - mean
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: ps_021
+  topic: probability_and_stats
+  module: module_01
+  title: Average of Four Scores
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is the average of 6, 8, 8, and 10?
+  answer_type: integer
+  correct_answer: 8
+  hint_1: Add the scores.
+  hint_2: Divide by 4.
+  hint_3: Finish.
+  full_solution: 6 + 8 + 8 + 10 = 32, and 32 divided by 4 is 8.
+  skills:
+  - statistics
+  - mean
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: ps_022
+  topic: probability_and_stats
+  module: module_01
+  title: Median of Five Numbers
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is the median of 2, 5, 7, 9, and 11?
+  answer_type: integer
+  correct_answer: 7
+  hint_1: The numbers are already in order.
+  hint_2: Pick the middle one.
+  hint_3: There are 5 numbers.
+  full_solution: The middle number is 7, so the median is 7.
+  skills:
+  - statistics
+  - median
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: ps_023
+  topic: probability_and_stats
+  module: module_01
+  title: Median Needs Sorting
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is the median of 9, 3, 5, 11, and 7?
+  answer_type: integer
+  correct_answer: 7
+  hint_1: Sort the numbers first.
+  hint_2: Then find the middle one.
+  hint_3: There are 5 numbers.
+  full_solution: In order the numbers are 3, 5, 7, 9, 11. The middle number is 7.
+  skills:
+  - statistics
+  - median
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: ps_024
+  topic: probability_and_stats
+  module: module_01
+  title: Mode of a List
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is the mode of 3, 5, 5, 7, 8?
+  answer_type: integer
+  correct_answer: 5
+  hint_1: Which number appears most often?
+  hint_2: Count repeats.
+  hint_3: Choose the most common.
+  full_solution: The number 5 appears twice, more than any other number, so the mode
+    is 5.
+  skills:
+  - statistics
+  - mode
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: ps_025
+  topic: probability_and_stats
+  module: module_01
+  title: No Mode or Many?
+  difficulty: medium
+  problem_type: explain_your_thinking
+  prompt: Explain what the mode tells us in a data set.
+  answer_type: free_text
+  correct_answer: The mode is the value that appears most often, so it tells us which
+    result shows up the most.
+  hint_1: Think frequency.
+  hint_2: Which value appears most often?
+  hint_3: Say what that means.
+  full_solution: The mode is the most frequent value. It tells us which outcome happens
+    or appears most often in the data.
+  skills:
+  - statistics
+  - explanation
+  points: 25
+  reasoning_required: true
+  review_by: auto
+- id: ps_026
+  topic: probability_and_stats
+  module: module_01
+  title: Range of a Set
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is the range of 4, 9, 12, and 15?
+  answer_type: integer
+  correct_answer: 11
+  hint_1: Largest minus smallest.
+  hint_2: 15 - 4.
+  hint_3: Finish.
+  full_solution: The range is 15 - 4 = 11.
+  skills:
+  - statistics
+  - range
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: ps_027
+  topic: probability_and_stats
+  module: module_01
+  title: Explain Why More Data Helps
+  difficulty: medium
+  problem_type: explain_your_thinking
+  prompt: Explain why average scores from more games can be more trustworthy than
+    average scores from just one or two games.
+  answer_type: free_text
+  correct_answer: Because more data smooths out lucky or unlucky results and gives
+    a fairer picture.
+  hint_1: Think about one weird game.
+  hint_2: Can one result be misleading?
+  hint_3: More data balances things.
+  full_solution: A very high or very low result can distort a tiny sample. With more
+    games, unusual results matter less, so the average gives a fairer picture of the
+    player's usual performance.
+  skills:
+  - statistics
+  - explanation
+  points: 30
+  reasoning_required: true
+  review_by: auto
+- id: ps_028
+  topic: probability_and_stats
+  module: module_01
+  title: Chance of Rolling 1 or 2
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is the probability of rolling a 1 or a 2 on a fair die?
+  answer_type: fraction
+  correct_answer: 1/3
+  hint_1: Count favorable results.
+  hint_2: There are 2 good faces.
+  hint_3: Compare with 6 total faces.
+  full_solution: The favorable outcomes are 1 and 2, so the probability is 2/6 = 1/3.
+  skills:
+  - probability
+  - fractions
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: ps_029
+  topic: probability_and_stats
+  module: module_01
+  title: Chance of Rolling at Least 5
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is the probability of rolling at least 5 on a fair die?
+  answer_type: fraction
+  correct_answer: 1/3
+  hint_1: Which faces are at least 5?
+  hint_2: Count them.
+  hint_3: Divide by 6.
+  full_solution: The favorable outcomes are 5 and 6, so the probability is 2/6 = 1/3.
+  skills:
+  - probability
+  - fractions
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: ps_030
+  topic: probability_and_stats
+  module: module_01
+  title: Two Heads in Two Tosses
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is the probability of getting two heads when a fair coin is tossed
+    twice?
+  answer_type: fraction
+  correct_answer: 1/4
+  hint_1: List the outcomes HH, HT, TH, TT.
+  hint_2: Which are favorable?
+  hint_3: Favorable over total.
+  full_solution: 'There are 4 equally likely outcomes: HH, HT, TH, TT. Only HH is
+    favorable, so the probability is 1/4.'
+  skills:
+  - probability
+  - coins
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: ps_031
+  topic: probability_and_stats
+  module: module_01
+  title: Exactly One Head in Two Tosses
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is the probability of getting exactly one head when a fair coin is
+    tossed twice?
+  answer_type: fraction
+  correct_answer: 1/2
+  hint_1: List all 4 outcomes.
+  hint_2: Which have exactly one head?
+  hint_3: Count them.
+  full_solution: The outcomes with exactly one head are HT and TH, so there are 2
+    favorable outcomes out of 4. The probability is 1/2.
+  skills:
+  - probability
+  - coins
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: ps_032
+  topic: probability_and_stats
+  module: module_01
+  title: More Heads Than Tails?
+  difficulty: medium
+  problem_type: explain_your_thinking
+  prompt: When tossing two fair coins, explain why getting exactly one head is more
+    likely than getting two heads.
+  answer_type: free_text
+  correct_answer: Because exactly one head can happen in two ways, HT and TH, but
+    two heads only happens in one way, HH.
+  hint_1: List all outcomes.
+  hint_2: Compare the favorable cases.
+  hint_3: Count them carefully.
+  full_solution: The four equally likely outcomes are HH, HT, TH, and TT. Exactly
+    one head occurs in HT and TH, which is 2 outcomes. Two heads occurs only in HH,
+    which is 1 outcome.
+  skills:
+  - probability
+  - explanation
+  points: 30
+  reasoning_required: true
+  review_by: auto
+- id: ps_033
+  topic: probability_and_stats
+  module: module_01
+  title: Backgammon Single Die
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: In backgammon, if you only look at one die, what is the probability it shows
+    a 6?
+  answer_type: fraction
+  correct_answer: 1/6
+  hint_1: A die has 6 equal faces.
+  hint_2: One face is a 6.
+  hint_3: Favorable over total.
+  full_solution: There is 1 favorable face out of 6 total faces, so the probability
+    is 1/6.
+  skills:
+  - probability
+  - backgammon
+  - dice
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: ps_034
+  topic: probability_and_stats
+  module: module_01
+  title: Backgammon Doubles
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: In backgammon, what is the probability of rolling doubles with two fair
+    dice?
+  answer_type: fraction
+  correct_answer: 1/6
+  hint_1: Count the doubles outcomes.
+  hint_2: Compare with 36 total outcomes.
+  hint_3: Simplify.
+  full_solution: The doubles are (1,1), (2,2), ..., (6,6), so there are 6 favorable
+    outcomes out of 36. That is 1/6.
+  skills:
+  - probability
+  - backgammon
+  - dice
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: ps_035
+  topic: probability_and_stats
+  module: module_01
+  title: Bigger Sum More Likely?
+  difficulty: hard
+  problem_type: explain_your_thinking
+  prompt: Explain why a bigger dice sum is not always more likely than a smaller one.
+  answer_type: free_text
+  correct_answer: Because probability depends on how many pairs make the sum, not
+    on how large the sum is.
+  hint_1: Compare sums 7 and 12.
+  hint_2: Which has more ordered pairs?
+  hint_3: Count possibilities, not size.
+  full_solution: Sum 12 is larger than sum 7, but 12 happens only as (6,6) while 7
+    happens in 6 different ordered ways. So larger sums are not automatically more
+    likely.
+  skills:
+  - probability
+  - explanation
+  - dice
+  points: 35
+  reasoning_required: true
+  review_by: auto
+- id: ps_036
+  topic: probability_and_stats
+  module: module_01
+  title: Most Likely Dice Sum
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: Which sum is most likely when two fair dice are rolled?
+  answer_type: integer
+  correct_answer: 7
+  hint_1: Count outcomes for sums near the middle.
+  hint_2: Compare 6, 7, and 8.
+  hint_3: Which has the most ordered pairs?
+  full_solution: Sum 7 has the most ordered outcomes, 6 in total, so it is the most
+    likely sum.
+  skills:
+  - probability
+  - dice
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: ps_037
+  topic: probability_and_stats
+  module: module_01
+  title: Sample Average
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: The heights of 3 plants are 8 cm, 10 cm, and 12 cm. What is the average
+    height?
+  answer_type: integer
+  correct_answer: 10
+  hint_1: Add the heights.
+  hint_2: Divide by 3.
+  hint_3: Finish.
+  full_solution: 8 + 10 + 12 = 30, and 30 divided by 3 is 10 cm.
+  skills:
+  - statistics
+  - mean
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: ps_038
+  topic: probability_and_stats
+  module: module_01
+  title: Center of Data
+  difficulty: medium
+  problem_type: explain_your_thinking
+  prompt: Explain what an average is trying to tell us about a group of numbers.
+  answer_type: free_text
+  correct_answer: It tells us a typical or central value by sharing the total equally
+    across the data points.
+  hint_1: Think sharing fairly.
+  hint_2: Total amount spread evenly.
+  hint_3: Central value.
+  full_solution: The average tells us what each value would be if the total were shared
+    equally. It gives a sense of the center of the data.
+  skills:
+  - statistics
+  - explanation
+  points: 25
+  reasoning_required: true
+  review_by: auto
+- id: ps_039
+  topic: probability_and_stats
+  module: module_01
+  title: Most Frequent Letter
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is the mode of the letters in A, B, A, C, A, B?
+  answer_type: free_text
+  correct_answer: A
+  hint_1: Count each letter.
+  hint_2: Which appears most often?
+  hint_3: Choose that letter.
+  full_solution: A appears 3 times, B appears 2 times, and C appears 1 time, so the
+    mode is A.
+  skills:
+  - statistics
+  - mode
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: ps_040
+  topic: probability_and_stats
+  module: module_01
+  title: Data Range Again
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is the range of 11, 14, 14, 18, and 20?
+  answer_type: integer
+  correct_answer: 9
+  hint_1: Largest minus smallest.
+  hint_2: 20 - 11.
+  hint_3: Finish.
+  full_solution: The range is 20 - 11 = 9.
+  skills:
+  - statistics
+  - range
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: ps_041
+  topic: probability_and_stats
+  module: module_01
+  title: Fraction from a Spinner
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: A spinner has 10 equal sections and 4 of them are green. What is the probability
+    of green?
+  answer_type: fraction
+  correct_answer: 2/5
+  hint_1: Favorable over total.
+  hint_2: 4 out of 10.
+  hint_3: Simplify the fraction.
+  full_solution: The probability is 4/10, which simplifies to 2/5.
+  skills:
+  - probability
+  - simplification
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: ps_042
+  topic: probability_and_stats
+  module: module_01
+  title: Compare Two Bags
+  difficulty: hard
+  problem_type: explain_your_thinking
+  prompt: Bag A has 1 red and 1 blue marble. Bag B has 10 red and 10 blue marbles.
+    Explain why the chance of drawing red is the same from both bags.
+  answer_type: free_text
+  correct_answer: Because in both bags red is half of the marbles, so the probability
+    is 1/2.
+  hint_1: Compare the fraction red/total.
+  hint_2: 1 out of 2 and 10 out of 20.
+  hint_3: Simplify both fractions.
+  full_solution: In Bag A, the chance of red is 1/2. In Bag B, the chance is 10/20,
+    which is also 1/2. So the chances are the same.
+  skills:
+  - probability
+  - fractions
+  - explanation
+  points: 35
+  reasoning_required: true
+  review_by: auto
+- id: ps_043
+  topic: probability_and_stats
+  module: module_01
+  title: Small Sample Median
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is the median of 4, 4, 9?
+  answer_type: integer
+  correct_answer: 4
+  hint_1: The numbers are already in order.
+  hint_2: Pick the middle one.
+  hint_3: Finish.
+  full_solution: The middle number is 4, so the median is 4.
+  skills:
+  - statistics
+  - median
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: ps_044
+  topic: probability_and_stats
+  module: module_01
+  title: More Likely Red or Blue
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: A bag has 7 red marbles and 3 blue marbles. Which color is more likely to
+    be drawn?
+  answer_type: free_text
+  correct_answer: red
+  hint_1: Compare the counts.
+  hint_2: Which color has more marbles?
+  hint_3: More favorable outcomes means more likely.
+  full_solution: Red is more likely because there are 7 red marbles and only 3 blue
+    marbles.
+  skills:
+  - probability
+  - comparison
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: ps_045
+  topic: probability_and_stats
+  module: module_01
+  title: Explain Fair Coin Thinking
+  difficulty: medium
+  problem_type: explain_your_thinking
+  prompt: Explain why getting heads once in a row does not make tails more likely
+    on the next fair toss.
+  answer_type: free_text
+  correct_answer: Because a fair toss does not remember earlier tosses, so the next
+    toss is still 1/2 for heads and 1/2 for tails.
+  hint_1: Does the coin remember the last toss?
+  hint_2: Each fair toss starts fresh.
+  hint_3: The next toss still has two equal outcomes.
+  full_solution: A fair coin toss is independent of earlier tosses. Even if heads
+    just happened, the next toss is still equally likely to be heads or tails.
+  skills:
+  - probability
+  - explanation
+  points: 30
+  reasoning_required: true
+  review_by: auto
+- id: ps_046
+  topic: probability_and_stats
+  module: module_01
+  title: Fraction of Blue Cards
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: A box has 12 cards. 3 are blue. What is the probability of drawing a blue
+    card?
+  answer_type: fraction
+  correct_answer: 1/4
+  hint_1: Favorable over total.
+  hint_2: 3 out of 12.
+  hint_3: Simplify.
+  full_solution: The probability is 3/12 = 1/4.
+  skills:
+  - probability
+  - fractions
+  - simplification
+  points: 15
+  reasoning_required: false
+  review_by: auto
+- id: ps_047
+  topic: probability_and_stats
+  module: module_01
+  title: Dice and Coin Total Outcomes
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: You flip 1 fair coin and roll 1 fair die. How many total outcomes are possible?
+  answer_type: integer
+  correct_answer: 12
+  hint_1: The coin has 2 outcomes.
+  hint_2: The die has 6 outcomes.
+  hint_3: Multiply.
+  full_solution: There are 2 coin outcomes and 6 die outcomes, so 2 x 6 = 12 total
+    outcomes.
+  skills:
+  - probability
+  - counting
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: ps_048
+  topic: probability_and_stats
+  module: module_01
+  title: Coin and Die Favorable Outcomes
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: You flip 1 fair coin and roll 1 fair die. What is the probability of getting
+    heads and an even number?
+  answer_type: fraction
+  correct_answer: 1/4
+  hint_1: How many total outcomes are there?
+  hint_2: Heads can pair with 2, 4, and 6.
+  hint_3: Count favorable outcomes.
+  full_solution: There are 12 total outcomes. Favorable outcomes are H2, H4, and H6,
+    so 3 out of 12. That simplifies to 1/4.
+  skills:
+  - probability
+  - counting
+  - fractions
+  points: 25
+  reasoning_required: false
+  review_by: auto
+- id: ps_049
+  topic: probability_and_stats
+  module: module_01
+  title: Explain Why Equal Sections Matter
+  difficulty: medium
+  problem_type: explain_your_thinking
+  prompt: Explain why the sections of a spinner must be equal if we want each color
+    to be equally likely.
+  answer_type: free_text
+  correct_answer: Because larger sections take up more space and are easier to land
+    on, so equal chance needs equal-sized sections.
+  hint_1: Think about big versus small targets.
+  hint_2: Is landing on a larger section easier?
+  hint_3: Equal chance needs equal size.
+  full_solution: A bigger section covers more of the spinner, so the pointer reaches
+    it more often. For colors to be equally likely, their sections need to be equal-sized.
+  skills:
+  - probability
+  - explanation
+  points: 30
+  reasoning_required: true
+  review_by: auto
+- id: ps_050
+  topic: probability_and_stats
+  module: module_01
+  title: Why Fractions Fit Probability
+  difficulty: hard
+  problem_type: explain_your_thinking
+  prompt: Explain why fractions are such a natural way to describe probability.
+  answer_type: free_text
+  correct_answer: Because probability compares the number of favorable outcomes to
+    the total number of equally likely outcomes, which is exactly what a fraction
+    does.
+  hint_1: Think about favorable over total.
+  hint_2: What does a fraction compare?
+  hint_3: Use simple language.
+  full_solution: Probability is usually counted as favorable outcomes over total equally
+    likely outcomes. Fractions are made to compare a part with the whole, so they
+    fit probability naturally.
+  skills:
+  - probability
+  - fractions
+  - explanation
+  points: 40
+  reasoning_required: true
+  review_by: auto

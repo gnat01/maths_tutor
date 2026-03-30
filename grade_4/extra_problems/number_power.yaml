@@ -1,0 +1,37 @@
+problems:
+- id: np_extra_001
+  topic: number_power
+  module: extra_problems
+  title: Extra Number Power Template
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is 299*11? 
+  answer_type: integer
+  correct_answer: 3289 
+  hint_1: Consider that 299 = 300 - 1.
+  hint_2: Note that 11 = 10 + 1.  
+  hint_3: To multiply by 10, add a 0 at the end of a number
+  full_solution: 299*11 = (300-1)*(10+1) = 3000 + 300 - 10 - 1 = 3289 
+  skills:
+  - mental_math
+  points: 20
+  reasoning_required: false
+  review_by: auto
+- id: np_extra_002
+  topic: number_power
+  module: extra_problems
+  title: Extra Number Power Template
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: Estimate quickly as close as possible what is 3739*999? 
+  answer_type: integer
+  correct_answer: 3740000
+  hint_1: Consider that 3739 = 3740 - 1 and 999 = 1000 - 1.
+  hint_2: Note that to estimate the product, I can use nicer numbers that are very close to the actual values
+  hint_3: Try replacing 3739 by 3740 and 999 by 1000
+  full_solution: Replacing 3739 by 3740 and 999 by 1000, 3740 * 1000 = 3740000 
+  skills:
+  - mental_math
+  points: 35
+  reasoning_required: false
+  review_by: auto
