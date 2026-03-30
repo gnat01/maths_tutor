@@ -1,0 +1,1799 @@
+- id: np_extra_002
+  topic: number_power
+  module: extra_problems
+  title: Multiply by 11 - Simple
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is 45 * 11?
+  answer_type: integer
+  correct_answer: 495
+  hint_1: 45 * 11 = 45 * (10 + 1)
+  hint_2: 45 * 10 = 450
+  hint_3: Now add 45 to that.
+  full_solution: 45 * 11 = 450 + 45 = 495
+  skills: [mental_math, distributive_property]
+  points: 10
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_003
+  topic: number_power
+  module: extra_problems
+  title: Multiply by 5
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is 48 * 5?
+  answer_type: integer
+  correct_answer: 240
+  hint_1: Multiplying by 5 is the same as multiplying by 10 then halving.
+  hint_2: 48 * 10 = 480
+  hint_3: Half of 480 is?
+  full_solution: 48 * 5 = (48 * 10) / 2 = 480 / 2 = 240
+  skills: [mental_math]
+  points: 10
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_004
+  topic: number_power
+  module: extra_problems
+  title: Multiply by 9
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is 7 * 9?
+  answer_type: integer
+  correct_answer: 63
+  hint_1: 9 = 10 - 1
+  hint_2: 7 * 10 = 70
+  hint_3: Now subtract 7.
+  full_solution: 7 * 9 = 7 * (10 - 1) = 70 - 7 = 63
+  skills: [mental_math]
+  points: 10
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_005
+  topic: number_power
+  module: extra_problems
+  title: Double and Halve
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is 16 * 5?
+  answer_type: integer
+  correct_answer: 80
+  hint_1: You can double one number and halve the other — the product stays the same!
+  hint_2: 16 * 5 = 8 * 10
+  hint_3: 8 * 10 = ?
+  full_solution: 16 * 5 = 8 * 10 = 80
+  skills: [mental_math]
+  points: 10
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_006
+  topic: number_power
+  module: extra_problems
+  title: Adding to 100
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is 64 + 36, do it superquick!
+  answer_type: integer
+  correct_answer: 100
+  hint_1: Break 36 into 30 + 6.
+  hint_2: 64 + 30 = 94
+  hint_3: 94 + 6 = ?
+  full_solution: 64 + 36 = 94 + 6 = 100
+  skills: [mental_math, addition]
+  points: 10
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_007
+  topic: number_power
+  module: extra_problems
+  title: Apple Sharing
+  difficulty: easy
+  problem_type: word_problem
+  prompt: Priya has 5 bags of apples. Each bag has 9 apples. How many apples does she have in total?
+  answer_type: integer
+  correct_answer: 45
+  hint_1: Multiply the number of bags by the number of apples in each bag.
+  hint_2: 5 * 9 = 5 * (10 - 1)
+  hint_3: 50 - 5 = ?
+  full_solution: 5 * 9 = 45 apples
+  skills: [mental_math, word_problems]
+  points: 10
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_008
+  topic: number_power
+  module: extra_problems
+  title: Sticker Collection
+  difficulty: medium 
+  problem_type: word_problem
+  prompt: Ravi has 39 books of stickers. Each book has 25 stickers. How many stickers does he have altogether?
+  answer_type: integer
+  correct_answer: 975
+  hint_1: Can you thinnk of how to write 39 to make this easy?
+  hint_2: 39 = 40 - 1, so you can multiple each by 25
+  hint_3: Answer is (40 * 25) - (1*25)
+  full_solution: 39 * 25 = 975 stickers
+  skills: [mental_math, word_problems]
+  points: 25
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_009
+  topic: number_power
+  module: extra_problems
+  title: Pencil Packs
+  difficulty: easy
+  problem_type: word_problem
+  prompt: A shop sells pencils in packs of 12. If you buy 5 packs and end up giving 2 packsto a friend, how many pencils do you have?
+  answer_type: integer
+  correct_answer: 36
+  hint_1: How many packs do you have after giving packs to your friend? Multiply that by 12
+  hint_2: After giving you friend 2 packs, you have 5 - 2 = 3 packs
+  hint_3: Multiply 3 * 12
+  full_solution: 12 * (5-2) = 12 * 3 = 36  pencils
+  skills: [mental_math, word_problems]
+  points: 15
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_010
+  topic: number_power
+  module: extra_problems
+  title: Classroom Chairs
+  difficulty: easy
+  problem_type: word_problem
+  prompt: There are 6 rows of chairs in a classroom. Each row has 8 chairs. How many chairs are there?
+  answer_type: integer
+  correct_answer: 48
+  hint_1: Multiply 6 by 8.
+  hint_2: 6 * 8 = 6 * (10 - 2)
+  hint_3: 60 - 12 = ?
+  full_solution: 6 * 8 = 48 chairs
+  skills: [mental_math, word_problems]
+  points: 10
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_011
+  topic: number_power
+  module: extra_problems
+  title: Extra chairs 
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: A classroom has 49 chairs. If chairs are arranged 5 in a row, how many rows are needed to accommodate all chairs?
+  answer_type: integer
+  correct_answer: 10
+  hint_1: Does 49 leave a remainder when it divides 5?
+  hint_2: The remainder represents chairs that need a separate row. Now can you tell how many rows needed?
+  hint_3: 49 / 5 gives quotient 9 and a remainder of 4.
+  full_solution: 49 / 5 = Quotient 9 and remainder 4 ; the last 4 chairs need anther row, which means 10 rows needed.
+  skills: [mental_math]
+  points: 20
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_012
+  topic: number_power
+  module: extra_problems
+  title: Spot the pattern! 
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: the patterns starts 1, 2, 4, 7, 11. What are the next two numbers in the series?
+  answer_type: integer
+  correct_answer: 16,22
+  hint_1: Notice anything about the consecutive numbers?
+  hint_2: Consecutive differences are increasing
+  hint_3: Pattern starts with consecutive number difference 1, then 2, 3, 4. The next differences are therewfore 5 and 6.
+  full_solution: Next number is 11 + 5 = 16, and the one after that is 16 + 6 = 22. Answer is 16,22
+  skills: [mental_math, pattern_recognition]
+  points: 40
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_013
+  topic: number_power
+  module: extra_problems
+  title: Multiply 199
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is 199 * 6?
+  answer_type: integer
+  correct_answer: 1194
+  hint_1: 199 = 200 - 1
+  hint_2: 200 * 6 = 1200
+  hint_3: Subtract 1 * 6.
+  full_solution: 199 * 6 = (200 - 1) * 6 = 1200 - 6 = 1194
+  skills: [mental_math]
+  points: 20
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_014
+  topic: number_power
+  module: extra_problems
+  title: Multiply by 11 - Carry Digits
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is 83 * 11?
+  answer_type: integer
+  correct_answer: 913
+  hint_1: For any two-digit number AB, AB * 11 puts (A+B) in the middle.
+  hint_2: 8 + 3 = 11, so you must carry the 1.
+  hint_3: The result is (8+1), 1, 3 = 913.
+  full_solution: 83 * 11 = 830 + 83 = 913. Middle digit trick with carry gives 9, 1, 3.
+  skills: [mental_math, number_patterns]
+  points: 25
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_015
+  topic: number_power
+  module: extra_problems
+  title: Split and Multiply
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is 13 * 14?
+  answer_type: integer
+  correct_answer: 182
+  hint_1: 13 * 14 = 13 * 10 + 13 * 4
+  hint_2: 13 * 10 = 130
+  hint_3: 13 * 4 = 52. Now add.
+  full_solution: 13 * 14 = 130 + 52 = 182
+  skills: [mental_math, distributive_property]
+  points: 20
+  reasoning_required: false
+  review_by: auto
+
+- id: ps_extra_001
+  topic: probability_and_stats 
+  module: extra_problems
+  title: Careful probability
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: A bag contains 4 black and 3 green hats. What is the probability you draw a green hat? Further, having drawn the green hat and kept it aside, what is the probability you draw another green hat?
+  answer_type: fraction
+  correct_answer: 3/7, 1/3
+  hint_1: How many hats in total and out of that how many green?
+  hint_2: Use the first hint; also after one green is drawn, how many hats in the bag in total and how many green?
+  hint_3: after the first green is drawn, there are 6 hats in the bag with 2 green
+  full_solution: 3/7, 2/6 which simplifies to 3/7, 1/3
+  skills: [mental_math, probability, counting]
+  points: 40
+  reasoning_required: true
+  review_by: ai_judge
+
+- id: ps_extra_002
+  topic: probability_and_stats
+  module: extra_problems
+  title: How many ways to make such a number?
+  difficulty: medium
+  problem_type: explain_your_thinking
+  prompt: I have digits from 1-6; in how many ways can I make a number such that when the number is read from left to right, every digit to the right is less than the digit to the left. Example - if I have 1,2,3 - the only way I can do this is to write 321
+  answer_type: integer
+  correct_answer: 1
+  hint_1: How do you arrange 1,2,3,4,5,6 so that digits decrease left to right?
+  hint_2: Can the first digit ever be anything other than 6?
+  hint_3: The number must begin 654...
+  full_solution: The number that satisfies this is 654321
+  skills: [mental_math, counting]
+  points: 40
+  reasoning_required: true
+  review_by: ai_judge
+
+- id: np_extra_018
+  topic: number_power
+  module: extra_problems
+  title: Consecutive Numbers Trick
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is 19 * 21?
+  answer_type: integer
+  correct_answer: 399
+  hint_1: Notice that 19 and 21 are both 1 away from 20.
+  hint_2: 19 * 21 = (20 - 1)(20 + 1) = 20^2 - 1^2
+  hint_3: 400 - 1 = ?
+  full_solution: 19 * 21 = 20^2 - 1 = 400 - 1 = 399
+  skills: [mental_math, algebra]
+  points: 25
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_019
+  topic: number_power
+  module: extra_problems
+  title: Multiply 301
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is 301 * 8?
+  answer_type: integer
+  correct_answer: 2408
+  hint_1: 301 = 300 + 1
+  hint_2: 300 * 8 = 2400
+  hint_3: Add 1 * 8.
+  full_solution: 301 * 8 = (300 + 1) * 8 = 2400 + 8 = 2408
+  skills: [mental_math]
+  points: 20
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_020
+  topic: number_power
+  module: extra_problems
+  title: Multiply by 50
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is 34 * 50?
+  answer_type: integer
+  correct_answer: 1700
+  hint_1: 50 = 100 / 2
+  hint_2: 34 * 100 = 3400
+  hint_3: 3400 / 2 = ?
+  full_solution: 34 * 50 = 3400 / 2 = 1700
+  skills: [mental_math]
+  points: 20
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_021
+  topic: number_power
+  module: extra_problems
+  title: Cookie Boxes
+  difficulty: medium
+  problem_type: word_problem
+  prompt: A bakery packs 99 cookies into each box. A school orders 8 boxes for a party. How many cookies is that in total?
+  answer_type: integer
+  correct_answer: 792
+  hint_1: You need 99 * 8.
+  hint_2: 99 = 100 - 1
+  hint_3: 800 - 8 = ?
+  full_solution: 99 * 8 = (100 - 1) * 8 = 800 - 8 = 792 cookies
+  skills: [mental_math, word_problems]
+  points: 20
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_022
+  topic: number_power
+  module: extra_problems
+  title: Sports Day Laps
+  difficulty: medium
+  problem_type: word_problem
+  prompt: On sports day, 25 students each ran 11 laps of the track. How many laps were run altogether?
+  answer_type: integer
+  correct_answer: 275
+  hint_1: 25 * 11 = 25 * (10 + 1)
+  hint_2: 25 * 10 = 250
+  hint_3: 250 + 25 = ?
+  full_solution: 25 * 11 = 250 + 25 = 275 laps
+  skills: [mental_math, word_problems]
+  points: 20
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_023
+  topic: number_power
+  module: extra_problems
+  title: Library Books
+  difficulty: medium
+  problem_type: word_problem
+  prompt: A library has 15 shelves. Each shelf holds 24 books. How many books can the library hold in total?
+  answer_type: integer
+  correct_answer: 360
+  hint_1: 15 * 24 = 15 * 20 + 15 * 4
+  hint_2: 15 * 20 = 300
+  hint_3: 15 * 4 = 60. Add them.
+  full_solution: 15 * 24 = 300 + 60 = 360 books
+  skills: [mental_math, word_problems]
+  points: 20
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_024
+  topic: number_power
+  module: extra_problems
+  title: Savings Challenge
+  difficulty: medium
+  problem_type: word_problem
+  prompt: Meena saves 25 rupees every day for 36 days. How much has she saved in total?
+  answer_type: integer
+  correct_answer: 900
+  hint_1: 25 * 36 = ?
+  hint_2: 25 = 100 / 4, so 25 * 36 = 3600 / 4
+  hint_3: 3600 / 4 = ?
+  full_solution: 25 * 36 = 3600 / 4 = 900 rupees
+  skills: [mental_math, word_problems]
+  points: 20
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_025
+  topic: number_power
+  module: extra_problems
+  title: Tile Floor
+  difficulty: medium
+  problem_type: word_problem
+  prompt: A floor is 19 tiles long and 21 tiles wide. How many tiles cover the floor?
+  answer_type: integer
+  correct_answer: 399
+  hint_1: 19 * 21 = (20 - 1)(20 + 1)
+  hint_2: This equals 20^2 - 1^2
+  hint_3: 400 - 1 = ?
+  full_solution: 19 * 21 = 400 - 1 = 399 tiles
+  skills: [mental_math, word_problems, algebra]
+  points: 25
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_026
+  topic: number_power
+  module: extra_problems
+  title: Precedence - Multiply Before Add
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is 2 + 3 * 4?
+  answer_type: integer
+  correct_answer: 14
+  hint_1: Do you add first or multiply first?
+  hint_2: Rule - always multiply before you add!
+  hint_3: 3 * 4 = 12, then 2 + 12 = ?
+  full_solution: 2 + 3 * 4 = 2 + 12 = 14. Not 20! Multiply before adding.
+  skills: [operator_precedence]
+  points: 20
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_027
+  topic: number_power
+  module: extra_problems
+  title: Brackets Change Everything
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is (2 + 3) * 4?
+  answer_type: integer
+  correct_answer: 20
+  hint_1: Brackets come first — always!
+  hint_2: 2 + 3 = 5
+  hint_3: Now multiply 5 * 4.
+  full_solution: (2 + 3) * 4 = 5 * 4 = 20
+  skills: [operator_precedence]
+  points: 20
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_028
+  topic: number_power
+  module: extra_problems
+  title: Multiply Before Subtract
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is 10 - 2 * 3?
+  answer_type: integer
+  correct_answer: 4
+  hint_1: Do you subtract first or multiply first?
+  hint_2: Multiply first! 2 * 3 = 6
+  hint_3: 10 - 6 = ?
+  full_solution: 10 - 2 * 3 = 10 - 6 = 4. Not 24! Multiply before subtracting.
+  skills: [operator_precedence]
+  points: 20
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_029
+  topic: number_power
+  module: extra_problems
+  title: Three Operations
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is 20 - 3 * 4 + 2?
+  answer_type: integer
+  correct_answer: 10
+  hint_1: Step 1 - find the multiplication part first.
+  hint_2: 3 * 4 = 12
+  hint_3: Now 20 - 12 + 2 = ?
+  full_solution: 20 - 3*4 + 2 = 20 - 12 + 2 = 8 + 2 = 10
+  skills: [operator_precedence]
+  points: 25
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_030
+  topic: number_power
+  module: extra_problems
+  title: Spot the Trap
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: A student says 1 + 4 * 5 = 25. Are they right? What is the correct answer?
+  answer_type: integer
+  correct_answer: 21
+  hint_1: The student added first. Is that allowed?
+  hint_2: Multiply before you add - 4 * 5 = 20
+  hint_3: 1 + 20 = ?
+  full_solution: 1 + 4 * 5 = 1 + 20 = 21. The student wrongly added first.
+  skills: [operator_precedence]
+  points: 25
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_031
+  topic: number_power
+  module: extra_problems
+  title: Division Before Addition
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is 8 + 12 / 4?
+  answer_type: integer
+  correct_answer: 11
+  hint_1: Division comes before addition.
+  hint_2: 12 / 4 = 3
+  hint_3: 8 + 3 = ?
+  full_solution: 8 + 12 / 4 = 8 + 3 = 11
+  skills: [operator_precedence]
+  points: 20
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_032
+  topic: number_power
+  module: extra_problems
+  title: All Four Operations
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: What is 5 + 2 * 3 - 10 / 2?
+  answer_type: integer
+  correct_answer: 6
+  hint_1: First do all multiplications and divisions left to right.
+  hint_2: 2 * 3 = 6 and 10 / 2 = 5
+  hint_3: Now 5 + 6 - 5 = ?
+  full_solution: 5 + 2*3 - 10/2 = 5 + 6 - 5 = 6
+  skills: [operator_precedence]
+  points: 30
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_033
+  topic: number_power
+  module: extra_problems
+  title: Nested Brackets
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: What is (2 + (3 * 4)) - 5?
+  answer_type: integer
+  correct_answer: 9
+  hint_1: Work from the innermost brackets outward.
+  hint_2: Inner bracket - 3 * 4 = 12. Outer - 2 + 12 = 14
+  hint_3: 14 - 5 = ?
+  full_solution: (2 + (3 * 4)) - 5 = (2 + 12) - 5 = 14 - 5 = 9
+  skills: [operator_precedence]
+  points: 30
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_034
+  topic: number_power
+  module: extra_problems
+  title: Candies and Bags
+  difficulty: medium
+  problem_type: word_problem
+  prompt: Arjun has 10 candies. He gets 3 bags, each with 5 candies inside. How many candies does he have now?
+  answer_type: integer
+  correct_answer: 25
+  hint_1: Total = 10 + 3 * 5
+  hint_2: Multiply first - 3 * 5 = 15
+  hint_3: 10 + 15 = ?
+  full_solution: 10 + 3 * 5 = 10 + 15 = 25 candies
+  skills: [operator_precedence, word_problems]
+  points: 25
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_035
+  topic: number_power
+  module: extra_problems
+  title: Shopping and Spending
+  difficulty: medium
+  problem_type: word_problem
+  prompt: Sunita has 10 rupees. She earns 3 more, then buys 2 pencils at 4 rupees each. How much does she have left?
+  answer_type: integer
+  correct_answer: 5
+  hint_1: She starts with 10 and earns 3 more - (10 + 3) = 13
+  hint_2: She spends 2 * 4 = 8 rupees.
+  hint_3: 13 - 8 = ?
+  full_solution: (10 + 3) - 2 * 4 = 13 - 8 = 5 rupees left
+  skills: [operator_precedence, word_problems]
+  points: 25
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_036
+  topic: number_power
+  module: extra_problems
+  title: Square Near 50
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: What is 48 * 48?
+  answer_type: integer
+  correct_answer: 2304
+  hint_1: 48 = 50 - 2
+  hint_2: (50 - 2)^2 = 50^2 - 2*50*2 + 2^2
+  hint_3: 2500 - 200 + 4 = ?
+  full_solution: 48^2 = (50-2)^2 = 2500 - 200 + 4 = 2304
+  skills: [mental_math, algebra]
+  points: 35
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_037
+  topic: number_power
+  module: extra_problems
+  title: 125 Times 8
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: What is 125 * 8?
+  answer_type: integer
+  correct_answer: 1000
+  hint_1: 125 * 8 = 125 * 2 * 2 * 2
+  hint_2: 125 * 2 = 250, then 250 * 2 = 500
+  hint_3: 500 * 2 = ?
+  full_solution: 125 * 8 = 250 * 4 = 500 * 2 = 1000
+  skills: [mental_math, number_patterns]
+  points: 30
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_038
+  topic: number_power
+  module: extra_problems
+  title: 998 Times 5
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: What is 998 * 5?
+  answer_type: integer
+  correct_answer: 4990
+  hint_1: 998 = 1000 - 2
+  hint_2: 1000 * 5 = 5000
+  hint_3: Subtract 2 * 5 from 5000.
+  full_solution: 998 * 5 = (1000 - 2) * 5 = 5000 - 10 = 4990
+  skills: [mental_math]
+  points: 30
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_039
+  topic: number_power
+  module: extra_problems
+  title: Difference of Squares
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: What is 37 * 43?
+  answer_type: integer
+  correct_answer: 1591
+  hint_1: 37 * 43 = (40 - 3)(40 + 3)
+  hint_2: This is 40^2 - 3^2
+  hint_3: 1600 - 9 = ?
+  full_solution: 37 * 43 = 40^2 - 9 = 1600 - 9 = 1591
+  skills: [mental_math, algebra]
+  points: 35
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_040
+  topic: number_power
+  module: extra_problems
+  title: Square of 25
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is 25 * 25?
+  answer_type: integer
+  correct_answer: 625
+  hint_1: For any number ending in 5, take the tens digit and multiply it by the next number up.
+  hint_2: Tens digit is 2. Next number is 3. 2 * 3 = 6.
+  hint_3: Append 25 to get your answer.
+  full_solution: 25^2 = 625. Trick - tens digit 2, next is 3, 2*3=6, append 25.
+  skills: [mental_math, number_patterns]
+  points: 25
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_041
+  topic: number_power
+  module: extra_problems
+  title: Stadium Seating
+  difficulty: hard
+  problem_type: word_problem
+  prompt: A stadium has 99 rows of seats. Each row has 48 seats. How many seats are there in total?
+  answer_type: integer
+  correct_answer: 4752
+  hint_1: 99 * 48 = (100 - 1) * 48
+  hint_2: 100 * 48 = 4800
+  hint_3: 4800 - 48 = ?
+  full_solution: 99 * 48 = 4800 - 48 = 4752 seats
+  skills: [mental_math, word_problems]
+  points: 30
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_042
+  topic: number_power
+  module: extra_problems
+  title: Square Garden Area
+  difficulty: hard
+  problem_type: word_problem
+  prompt: A square garden has sides of 52 metres. What is the area of the garden in square metres?
+  answer_type: integer
+  correct_answer: 2704
+  hint_1: Area = side * side = 52 * 52
+  hint_2: (50 + 2)^2 = 50^2 + 2*50*2 + 2^2
+  hint_3: 2500 + 200 + 4 = ?
+  full_solution: 52^2 = 2500 + 200 + 4 = 2704 sq metres
+  skills: [mental_math, word_problems, geometry]
+  points: 35
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_043
+  topic: number_power
+  module: extra_problems
+  title: Mango Orchard
+  difficulty: hard
+  problem_type: word_problem
+  prompt: A mango orchard is arranged with 37 trees along one side and 43 trees along the other. How many trees are there in total?
+  answer_type: integer
+  correct_answer: 1591
+  hint_1: 37 * 43 = (40-3)(40+3)
+  hint_2: That is 40^2 - 3^2
+  hint_3: 1600 - 9 = ?
+  full_solution: 37 * 43 = 40^2 - 9 = 1591 trees
+  skills: [mental_math, word_problems, algebra]
+  points: 35
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_044
+  topic: number_power
+  module: extra_problems
+  title: Train Passengers
+  difficulty: hard
+  problem_type: word_problem
+  prompt: A train has 125 carriages. Each carriage holds 8 passengers. How many passengers can the train carry?
+  answer_type: integer
+  correct_answer: 1000
+  hint_1: 125 * 8 = 125 * 2 * 2 * 2
+  hint_2: 125 * 2 = 250, 250 * 2 = 500
+  hint_3: 500 * 2 = ?
+  full_solution: 125 * 8 = 1000 passengers
+  skills: [mental_math, word_problems, number_patterns]
+  points: 30
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_045
+  topic: number_power
+  module: extra_problems
+  title: Market Bags of Rice
+  difficulty: hard
+  problem_type: word_problem
+  prompt: At a market, 998 people each buy 5 bags of rice. How many bags of rice are sold?
+  answer_type: integer
+  correct_answer: 4990
+  hint_1: 998 * 5 = (1000 - 2) * 5
+  hint_2: 1000 * 5 = 5000
+  hint_3: 5000 - 10 = ?
+  full_solution: 998 * 5 = 5000 - 10 = 4990 bags
+  skills: [mental_math, word_problems]
+  points: 30
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_046
+  topic: number_power
+  module: extra_problems
+  title: Multiples of 9 Pattern
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: "What is 9 * 8? Hint: the digits of every multiple of 9 add up to 9!"
+  answer_type: integer
+  correct_answer: 72
+  hint_1: The tens digit of 9*8 is 7.
+  hint_2: The digits must add to 9. So 7 + ? = 9
+  hint_3: Units digit must be 2.
+  full_solution: 9 * 8 = 72. Check - 7 + 2 = 9. Pattern holds!
+  skills: [number_patterns, mental_math]
+  points: 15
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_047
+  topic: number_power
+  module: extra_problems
+  title: Sum 1 to 10
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: "What is 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10?"
+  answer_type: integer
+  correct_answer: 55
+  hint_1: Pair up numbers from opposite ends - 1+10, 2+9, 3+8...
+  hint_2: Each pair adds to 11. How many pairs are there?
+  hint_3: 5 pairs * 11 = ?
+  full_solution: (1+10)+(2+9)+(3+8)+(4+7)+(5+6) = 5 * 11 = 55
+  skills: [number_patterns, mental_math]
+  points: 25
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_048
+  topic: number_power
+  module: extra_problems
+  title: Powers of 2
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is 2 * 2 * 2 * 2 * 2?
+  answer_type: integer
+  correct_answer: 32
+  hint_1: This is 2 to the power of 5.
+  hint_2: 2^1=2, 2^2=4, 2^3=8, 2^4=16 ...
+  hint_3: Double 16.
+  full_solution: 2^5 = 32
+  skills: [number_patterns, exponents]
+  points: 20
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_049
+  topic: number_power
+  module: extra_problems
+  title: Even or Odd?
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: "Is 3 * 7 * 9 * 5 even or odd? Reason it out without calculating!"
+  answer_type: text
+  correct_answer: odd
+  hint_1: A product is even only if at least one factor is even.
+  hint_2: Check each number - are 3, 7, 9, and 5 all odd?
+  hint_3: Odd * Odd = Odd. Always.
+  full_solution: All factors are odd, so the product is odd. (It equals 945.)
+  skills: [number_patterns, reasoning]
+  points: 20
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_050
+  topic: number_power
+  module: extra_problems
+  title: Multiply by 111
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is 27 * 111?
+  answer_type: integer
+  correct_answer: 2997
+  hint_1: 111 = 100 + 10 + 1
+  hint_2: 27*100=2700, 27*10=270, 27*1=27
+  hint_3: 2700 + 270 + 27 = ?
+  full_solution: 27 * 111 = 2700 + 270 + 27 = 2997
+  skills: [mental_math, distributive_property]
+  points: 25
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_051
+  topic: number_power
+  module: extra_problems
+  title: Divide by 5
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is 360 / 5?
+  answer_type: integer
+  correct_answer: 72
+  hint_1: Dividing by 5 is the same as multiplying by 2 then dividing by 10.
+  hint_2: 360 * 2 = 720
+  hint_3: 720 / 10 = ?
+  full_solution: 360 / 5 = 720 / 10 = 72
+  skills: [mental_math, division]
+  points: 15
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_052
+  topic: number_power
+  module: extra_problems
+  title: Divide by 25
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is 750 / 25?
+  answer_type: integer
+  correct_answer: 30
+  hint_1: Dividing by 25 is the same as multiplying by 4 then dividing by 100.
+  hint_2: 750 * 4 = 3000
+  hint_3: 3000 / 100 = ?
+  full_solution: 750 / 25 = 3000 / 100 = 30
+  skills: [mental_math, division]
+  points: 20
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_053
+  topic: number_power
+  module: extra_problems
+  title: Sharing Chocolates
+  difficulty: easy
+  problem_type: word_problem
+  prompt: 180 chocolates are shared equally among 5 friends. How many does each friend get?
+  answer_type: integer
+  correct_answer: 36
+  hint_1: 180 / 5 = ?
+  hint_2: Divide by 5 - multiply by 2 then divide by 10.
+  hint_3: 360 / 10 = ?
+  full_solution: 180 / 5 = 360 / 10 = 36 chocolates each
+  skills: [mental_math, division, word_problems]
+  points: 15
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_054
+  topic: number_power
+  module: extra_problems
+  title: Remainder Problem
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is the remainder when 47 is divided by 5?
+  answer_type: integer
+  correct_answer: 2
+  hint_1: How many times does 5 go into 47?
+  hint_2: 5 * 9 = 45
+  hint_3: 47 - 45 = ?
+  full_solution: 47 / 5 = 9 remainder 2, since 5*9=45 and 47-45=2
+  skills: [division, remainders]
+  points: 20
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_055
+  topic: number_power
+  module: extra_problems
+  title: Boxes of Crayons
+  difficulty: medium
+  problem_type: word_problem
+  prompt: A teacher has 144 crayons and wants to put them into boxes of 12. How many boxes does she need?
+  answer_type: integer
+  correct_answer: 12
+  hint_1: 144 / 12 = ?
+  hint_2: 12 * 10 = 120. How much more is needed?
+  hint_3: 12 * 12 = 144. So the answer is 12.
+  full_solution: 144 / 12 = 12 boxes
+  skills: [division, word_problems]
+  points: 20
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_056
+  topic: number_power
+  module: extra_problems
+  title: Add Near 100
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is 267 + 98?
+  answer_type: integer
+  correct_answer: 365
+  hint_1: 98 = 100 - 2
+  hint_2: 267 + 100 = 367
+  hint_3: Subtract 2.
+  full_solution: 267 + 98 = 267 + 100 - 2 = 365
+  skills: [mental_math, addition]
+  points: 10
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_057
+  topic: number_power
+  module: extra_problems
+  title: Subtract Near 100
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is 534 - 99?
+  answer_type: integer
+  correct_answer: 435
+  hint_1: 99 = 100 - 1
+  hint_2: 534 - 100 = 434
+  hint_3: Now add back 1.
+  full_solution: 534 - 99 = 534 - 100 + 1 = 435
+  skills: [mental_math, subtraction]
+  points: 10
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_058
+  topic: number_power
+  module: extra_problems
+  title: Complement to 1000
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is 1000 - 437?
+  answer_type: integer
+  correct_answer: 563
+  hint_1: Each digit except the last gets its complement to 9; the last gets its complement to 10.
+  hint_2: 9-4=5, 9-3=6
+  hint_3: 10-7=3. Put it together.
+  full_solution: 1000 - 437 = 563. Check - 437 + 563 = 1000.
+  skills: [mental_math, subtraction]
+  points: 25
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_059
+  topic: number_power
+  module: extra_problems
+  title: Add Three Numbers Cleverly
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is 47 + 38 + 53?
+  answer_type: integer
+  correct_answer: 138
+  hint_1: Look for pairs that add up to round numbers.
+  hint_2: 47 + 53 = 100
+  hint_3: 100 + 38 = ?
+  full_solution: 47 + 53 = 100, then 100 + 38 = 138
+  skills: [mental_math, addition]
+  points: 15
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_060
+  topic: number_power
+  module: extra_problems
+  title: Subtraction by Counting Up
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is 503 - 278?
+  answer_type: integer
+  correct_answer: 225
+  hint_1: Count up from 278 to 503.
+  hint_2: 278 to 300 is 22. Then 300 to 503 is 203.
+  hint_3: 22 + 203 = ?
+  full_solution: 503 - 278 = 22 + 203 = 225 (counting up method)
+  skills: [mental_math, subtraction]
+  points: 20
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_061
+  topic: number_power
+  module: extra_problems
+  title: Half of a Number
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is half of 346?
+  answer_type: integer
+  correct_answer: 173
+  hint_1: Half of 300 = 150.
+  hint_2: Half of 46 = 23.
+  hint_3: 150 + 23 = ?
+  full_solution: 346 / 2 = 150 + 23 = 173
+  skills: [mental_math, fractions]
+  points: 10
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_062
+  topic: number_power
+  module: extra_problems
+  title: One Quarter
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is one quarter of 200?
+  answer_type: integer
+  correct_answer: 50
+  hint_1: A quarter means dividing by 4.
+  hint_2: Half of 200 is 100.
+  hint_3: Half of 100 is?
+  full_solution: 200 / 4 = 50
+  skills: [mental_math, fractions]
+  points: 10
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_063
+  topic: number_power
+  module: extra_problems
+  title: Giving Away Marbles
+  difficulty: medium
+  problem_type: word_problem
+  prompt: Vikram has 120 marbles. He gives away 1/4 of them to his sister. How many marbles does he have left?
+  answer_type: integer
+  correct_answer: 90
+  hint_1: First find 1/4 of 120.
+  hint_2: 120 / 4 = 30
+  hint_3: 120 - 30 = ?
+  full_solution: 1/4 of 120 = 30. 120 - 30 = 90 marbles left.
+  skills: [fractions, word_problems]
+  points: 20
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_064
+  topic: number_power
+  module: extra_problems
+  title: Rectangle Perimeter
+  difficulty: easy
+  problem_type: word_problem
+  prompt: A rectangular garden is 15 metres long and 9 metres wide. What is its perimeter?
+  answer_type: integer
+  correct_answer: 48
+  hint_1: Perimeter = 2 * (length + width)
+  hint_2: 15 + 9 = 24
+  hint_3: 2 * 24 = ?
+  full_solution: Perimeter = 2 * (15 + 9) = 2 * 24 = 48 metres
+  skills: [geometry, word_problems]
+  points: 15
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_065
+  topic: number_power
+  module: extra_problems
+  title: Rectangle Area
+  difficulty: easy
+  problem_type: word_problem
+  prompt: A rectangular room is 11 metres long and 8 metres wide. What is its area in square metres?
+  answer_type: integer
+  correct_answer: 88
+  hint_1: Area = length * width
+  hint_2: 11 * 8 = 11 * (10 - 2)
+  hint_3: 110 - 22 = ?
+  full_solution: Area = 11 * 8 = 88 sq metres
+  skills: [geometry, word_problems, mental_math]
+  points: 15
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_066
+  topic: number_power
+  module: extra_problems
+  title: Field Area
+  difficulty: medium
+  problem_type: word_problem
+  prompt: A field is 99 metres long and 12 metres wide. What is its area?
+  answer_type: integer
+  correct_answer: 1188
+  hint_1: Area = 99 * 12
+  hint_2: 99 = 100 - 1, so 99 * 12 = 1200 - 12
+  hint_3: 1200 - 12 = ?
+  full_solution: 99 * 12 = 1200 - 12 = 1188 sq metres
+  skills: [geometry, word_problems, mental_math]
+  points: 20
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_067
+  topic: number_power
+  module: extra_problems
+  title: Buying and Change
+  difficulty: medium
+  problem_type: word_problem
+  prompt: Nisha buys 5 notebooks at 25 rupees each and 3 pens at 10 rupees each. She pays with a 200 rupee note. How much change does she get?
+  answer_type: integer
+  correct_answer: 45
+  hint_1: Cost of notebooks = 5 * 25 = 125
+  hint_2: Cost of pens = 3 * 10 = 30. Total = 155.
+  hint_3: Change = 200 - 155 = ?
+  full_solution: 5*25 + 3*10 = 125 + 30 = 155. Change = 200 - 155 = 45 rupees
+  skills: [word_problems, mental_math, operator_precedence]
+  points: 25
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_068
+  topic: number_power
+  module: extra_problems
+  title: School Trip Cost
+  difficulty: hard
+  problem_type: word_problem
+  prompt: 3 classes go on a school trip. Each class has 29 students. Tickets cost 15 rupees each. What is the total ticket cost?
+  answer_type: integer
+  correct_answer: 1305
+  hint_1: Total students = 3 * 29 = 3 * 30 - 3 = 87
+  hint_2: Total cost = 87 * 15
+  hint_3: 87 * 15 = 87 * 10 + 87 * 5 = 870 + 435 = ?
+  full_solution: 3*29=87 students. 87*15 = 870 + 435 = 1305 rupees
+  skills: [word_problems, mental_math]
+  points: 35
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_069
+  topic: number_power
+  module: extra_problems
+  title: Saving vs Spending
+  difficulty: hard
+  problem_type: word_problem
+  prompt: Rohan earns 250 rupees a week. He spends 125 rupees and saves the rest. After 8 weeks, how much has he saved?
+  answer_type: integer
+  correct_answer: 1000
+  hint_1: Weekly savings = 250 - 125 = 125 rupees
+  hint_2: Over 8 weeks = 125 * 8
+  hint_3: 125 * 8 = 1000
+  full_solution: Weekly savings = 125. Total = 125 * 8 = 1000 rupees
+  skills: [word_problems, mental_math]
+  points: 30
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_070
+  topic: number_power
+  module: extra_problems
+  title: Biscuit Factory
+  difficulty: hard
+  problem_type: word_problem
+  prompt: A factory makes 999 biscuits an hour. How many biscuits does it make in 7 hours?
+  answer_type: integer
+  correct_answer: 6993
+  hint_1: 999 * 7 = (1000 - 1) * 7
+  hint_2: 1000 * 7 = 7000
+  hint_3: 7000 - 7 = ?
+  full_solution: 999 * 7 = 7000 - 7 = 6993 biscuits
+  skills: [mental_math, word_problems]
+  points: 30
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_071
+  topic: number_power
+  module: extra_problems
+  title: Which is Bigger?
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: "Without a calculator, which is bigger: 25 * 40 or 24 * 41?"
+  answer_type: text
+  correct_answer: 25 * 40
+  hint_1: Calculate 25 * 40.
+  hint_2: 25 * 40 = 1000
+  hint_3: 24 * 41 = 24*40 + 24 = 960 + 24 = 984. Compare.
+  full_solution: 25*40=1000 and 24*41=984. So 25*40 is bigger.
+  skills: [reasoning, mental_math]
+  points: 25
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_072
+  topic: number_power
+  module: extra_problems
+  title: Find the Missing Number
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: "What number goes in the blank? ___ * 11 = 253"
+  answer_type: integer
+  correct_answer: 23
+  hint_1: You need to divide 253 by 11.
+  hint_2: 11 * 20 = 220. How much more is needed?
+  hint_3: 253 - 220 = 33. And 33 / 11 = 3. So 20 + 3 = ?
+  full_solution: 253 / 11 = 23. Check - 23 * 11 = 253.
+  skills: [reasoning, division]
+  points: 25
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_073
+  topic: number_power
+  module: extra_problems
+  title: Commutative Property
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: "True or False: 6 * 7 is the same as 7 * 6."
+  answer_type: text
+  correct_answer: "true"
+  hint_1: Try calculating both.
+  hint_2: 6 * 7 = 42 and 7 * 6 = 42.
+  hint_3: This is called the Commutative Property of Multiplication.
+  full_solution: "True. 6*7 = 42 = 7*6. Multiplication order doesn't matter."
+  skills: [reasoning, number_properties]
+  points: 10
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_074
+  topic: number_power
+  module: extra_problems
+  title: Repunit Pattern
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: "11*11=121, 111*111=12321, 1111*1111=1234321. What is 11111 * 11111?"
+  answer_type: integer
+  correct_answer: 123454321
+  hint_1: Look at the digit patterns in the answers.
+  hint_2: They go up then back down - 1,2,1 then 1,2,3,2,1 then 1,2,3,4,3,2,1
+  hint_3: The next one goes 1,2,3,4,5,4,3,2,1
+  full_solution: 11111^2 = 123454321. The digits count up to the number of 1s then back down.
+  skills: [number_patterns, reasoning]
+  points: 35
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_075
+  topic: number_power
+  module: extra_problems
+  title: Reverse Digits Puzzle
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: A two-digit number has digits that add up to 9. When you reverse its digits, you get a number 27 more. What is the original number?
+  answer_type: integer
+  correct_answer: 36
+  hint_1: Digit pairs that add to 9 are (1,8), (2,7), (3,6), (4,5).
+  hint_2: The reversed number is bigger, so the bigger digit is in the units place.
+  hint_3: Try 36 - reversed is 63. Does 63 - 36 = 27?
+  full_solution: 36. Digits 3+6=9. Reversed = 63. 63-36=27. Correct!
+  skills: [reasoning, number_patterns]
+  points: 35
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_076
+  topic: number_power
+  module: extra_problems
+  title: Seven Times Eight
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is 7 * 8?
+  answer_type: integer
+  correct_answer: 56
+  hint_1: 7 * 8 = 7 * (10 - 2)
+  hint_2: 7 * 10 = 70
+  hint_3: 70 - 14 = ?
+  full_solution: 7 * 8 = 70 - 14 = 56
+  skills: [mental_math, multiplication_tables]
+  points: 10
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_077
+  topic: number_power
+  module: extra_problems
+  title: Order Doesn't Matter
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is 8 * 7? Did you need to calculate again, or could you use a previous answer?
+  answer_type: integer
+  correct_answer: 56
+  hint_1: This is the same as 7 * 8!
+  hint_2: Multiplication is commutative - order doesn't matter.
+  hint_3: 7 * 8 = 56, so 8 * 7 = ?
+  full_solution: 8 * 7 = 56. Same as 7 * 8.
+  skills: [mental_math, number_properties]
+  points: 10
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_078
+  topic: number_power
+  module: extra_problems
+  title: Twelve Times Thirteen
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is 12 * 13?
+  answer_type: integer
+  correct_answer: 156
+  hint_1: 12 * 13 = 12 * 10 + 12 * 3
+  hint_2: 12 * 10 = 120
+  hint_3: 12 * 3 = 36. Add them.
+  full_solution: 12 * 13 = 120 + 36 = 156
+  skills: [mental_math, multiplication_tables]
+  points: 20
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_079
+  topic: number_power
+  module: extra_problems
+  title: Eleven Squared
+  difficulty: easy
+  problem_type: direct_answer
+  prompt: What is 11 * 11?
+  answer_type: integer
+  correct_answer: 121
+  hint_1: 11 * 11 = 11 * (10 + 1)
+  hint_2: 11 * 10 = 110
+  hint_3: 110 + 11 = ?
+  full_solution: 11 * 11 = 110 + 11 = 121
+  skills: [mental_math, multiplication_tables]
+  points: 10
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_080
+  topic: number_power
+  module: extra_problems
+  title: Sixteen Times Nine
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: What is 16 * 9?
+  answer_type: integer
+  correct_answer: 144
+  hint_1: 9 = 10 - 1
+  hint_2: 16 * 10 = 160
+  hint_3: 160 - 16 = ?
+  full_solution: 16 * 9 = 160 - 16 = 144
+  skills: [mental_math, multiplication_tables]
+  points: 20
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_081
+  topic: number_power
+  module: extra_problems
+  title: BODMAS Challenge 1
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: What is 100 - 4 * (3 + 2)?
+  answer_type: integer
+  correct_answer: 80
+  hint_1: Work inside brackets first.
+  hint_2: 3 + 2 = 5
+  hint_3: 4 * 5 = 20. Now 100 - 20 = ?
+  full_solution: 100 - 4*(3+2) = 100 - 20 = 80
+  skills: [operator_precedence]
+  points: 30
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_082
+  topic: number_power
+  module: extra_problems
+  title: BODMAS Challenge 2
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: What is (10 + 2) * (10 - 2)?
+  answer_type: integer
+  correct_answer: 96
+  hint_1: Solve each bracket first.
+  hint_2: 10 + 2 = 12 and 10 - 2 = 8
+  hint_3: 12 * 8 = ?
+  full_solution: (10+2)*(10-2) = 12 * 8 = 96
+  skills: [operator_precedence, mental_math]
+  points: 30
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_083
+  topic: number_power
+  module: extra_problems
+  title: BODMAS Challenge 3
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: What is 3 * 4 + 2 * 5 - 1?
+  answer_type: integer
+  correct_answer: 21
+  hint_1: Do all multiplications first.
+  hint_2: 3*4=12 and 2*5=10
+  hint_3: 12 + 10 - 1 = ?
+  full_solution: 3*4 + 2*5 - 1 = 12 + 10 - 1 = 21
+  skills: [operator_precedence]
+  points: 30
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_084
+  topic: number_power
+  module: extra_problems
+  title: Sticker BODMAS
+  difficulty: hard
+  problem_type: word_problem
+  prompt: Anu buys 4 packs of 6 stickers and 3 packs of 8 stickers. She gives away 5 stickers. How many does she have left?
+  answer_type: integer
+  correct_answer: 43
+  hint_1: Total = 4*6 + 3*8 - 5
+  hint_2: 4*6=24 and 3*8=24
+  hint_3: 24 + 24 - 5 = ?
+  full_solution: 4*6 + 3*8 - 5 = 24 + 24 - 5 = 43 stickers
+  skills: [operator_precedence, word_problems]
+  points: 35
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_085
+  topic: number_power
+  module: extra_problems
+  title: 204 Times 11
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: What is 204 * 11?
+  answer_type: integer
+  correct_answer: 2244
+  hint_1: 204 * 11 = 204 * 10 + 204
+  hint_2: 204 * 10 = 2040
+  hint_3: 2040 + 204 = ?
+  full_solution: 204 * 11 = 2040 + 204 = 2244
+  skills: [mental_math]
+  points: 30
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_086
+  topic: number_power
+  module: extra_problems
+  title: Factor Trick
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: What is 14 * 35?
+  answer_type: integer
+  correct_answer: 490
+  hint_1: 35 = 5 * 7, so 14 * 35 = 14 * 5 * 7
+  hint_2: 14 * 5 = 70
+  hint_3: 70 * 7 = ?
+  full_solution: 14 * 35 = 14 * 5 * 7 = 70 * 7 = 490
+  skills: [mental_math, factors]
+  points: 30
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_087
+  topic: number_power
+  module: extra_problems
+  title: Multiply Then Divide
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: What is 48 * 25 / 10?
+  answer_type: integer
+  correct_answer: 120
+  hint_1: Do * and / left to right.
+  hint_2: 48 * 25 = 1200
+  hint_3: 1200 / 10 = ?
+  full_solution: 48 * 25 / 10 = 1200 / 10 = 120
+  skills: [mental_math, operator_precedence]
+  points: 30
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_088
+  topic: number_power
+  module: extra_problems
+  title: 29 Times 31
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: What is 29 * 31?
+  answer_type: integer
+  correct_answer: 899
+  hint_1: 29 * 31 = (30 - 1)(30 + 1)
+  hint_2: This is 30^2 - 1
+  hint_3: 900 - 1 = ?
+  full_solution: 29 * 31 = 30^2 - 1 = 900 - 1 = 899
+  skills: [mental_math, algebra]
+  points: 30
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_089
+  topic: number_power
+  module: extra_problems
+  title: 10000 Minus
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: What is 10000 - 3456?
+  answer_type: integer
+  correct_answer: 6544
+  hint_1: Take each digit's complement to 9, except the last which uses 10.
+  hint_2: 9-3=6, 9-4=5, 9-5=4
+  hint_3: 10-6=4. Answer is 6544.
+  full_solution: 10000 - 3456 = 6544
+  skills: [mental_math, subtraction]
+  points: 30
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_090
+  topic: number_power
+  module: extra_problems
+  title: Square of 35
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: What is 35 * 35?
+  answer_type: integer
+  correct_answer: 1225
+  hint_1: For numbers ending in 5, multiply the tens digit by the next number up.
+  hint_2: Tens digit is 3. Next is 4. 3 * 4 = 12.
+  hint_3: Append 25 to get the answer.
+  full_solution: 35^2 = 1225. Trick - 3*(3+1)=12, append 25.
+  skills: [mental_math, number_patterns]
+  points: 30
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_091
+  topic: number_power
+  module: extra_problems
+  title: Speed and Distance
+  difficulty: hard
+  problem_type: word_problem
+  prompt: A car travels at 99 km per hour. How far does it go in 8 hours?
+  answer_type: integer
+  correct_answer: 792
+  hint_1: Distance = speed * time = 99 * 8
+  hint_2: 99 = 100 - 1
+  hint_3: 800 - 8 = ?
+  full_solution: 99 * 8 = (100-1)*8 = 800-8 = 792 km
+  skills: [mental_math, word_problems]
+  points: 30
+  reasoning_required: false
+  review_by: auto
+
+- id: np_extra_092
+  topic: number_power
+  module: extra_problems
+  title: Price Per Item
+  difficulty: hard
+  problem_type: word_problem
+  prompt: 24 identical toys cost 600 rupees in total. What does one toy cost?
+  answer_type: integer
+  correct_answer: 25
+  hint_1: Cost per toy = 600 / 24
+  hint_2: Simplify - 600/24 = 300/12
+  hint_3: 300 / 12 = 25
+  full_solution: 600 / 24 = 25 rupees per toy
+  skills: [division, word_problems]
+  points: 30
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_093
+  topic: number_power
+  module: extra_problems
+  title: Doubling Chain
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: Starting from 3, double the number 5 times in a row. What do you end up with?
+  answer_type: integer
+  correct_answer: 96
+  hint_1: "3 -> 6 -> 12 -> 24 -> ?"
+  hint_2: "24 -> 48 -> 96"
+  hint_3: This is 3 * 2^5 = 3 * 32
+  full_solution: 3 * 2^5 = 3 * 32 = 96
+  skills: [number_patterns, exponents]
+  points: 25
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_094
+  topic: number_power
+  module: extra_problems
+  title: Find the Mistake
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: "A student writes: 3 + 5 * 2 = 16. What mistake did they make, and what is the correct answer?"
+  answer_type: integer
+  correct_answer: 13
+  hint_1: Did the student follow the order of operations?
+  hint_2: You must multiply before adding - 5 * 2 = 10
+  hint_3: 3 + 10 = ?
+  full_solution: The student added before multiplying. Correct answer - 3 + 5*2 = 3 + 10 = 13
+  skills: [operator_precedence, reasoning]
+  points: 25
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_095
+  topic: number_power
+  module: extra_problems
+  title: Number Bond Challenge
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: "What two numbers multiply to give 36 and add to give 13?"
+  answer_type: text
+  correct_answer: 4 and 9
+  hint_1: "List pairs that multiply to 36: (1,36), (2,18), (3,12), (4,9), (6,6)"
+  hint_2: Which pair adds to 13?
+  hint_3: 4 + 9 = 13. Yes!
+  full_solution: "4 * 9 = 36 and 4 + 9 = 13. Answer: 4 and 9."
+  skills: [reasoning, factors]
+  points: 20
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_096
+  topic: number_power
+  module: extra_problems
+  title: Three Factors Together
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: What is 4 * 25 * 13?
+  answer_type: integer
+  correct_answer: 1300
+  hint_1: Reorder to find easy pairs first.
+  hint_2: 4 * 25 = 100
+  hint_3: 100 * 13 = ?
+  full_solution: 4 * 25 * 13 = 100 * 13 = 1300
+  skills: [mental_math, factors]
+  points: 30
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_097
+  topic: number_power
+  module: extra_problems
+  title: Square of 45
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: What is 45 * 45?
+  answer_type: integer
+  correct_answer: 2025
+  hint_1: For numbers ending in 5, use the trick - tens digit times next number, then append 25.
+  hint_2: Tens digit is 4. Next is 5. 4 * 5 = 20.
+  hint_3: Append 25 to get the answer.
+  full_solution: 45^2 = 2025. Trick - 4*(4+1)=20, append 25.
+  skills: [mental_math, number_patterns]
+  points: 35
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_098
+  topic: number_power
+  module: extra_problems
+  title: Multi-Step Shopping
+  difficulty: hard
+  problem_type: word_problem
+  prompt: A shop sells mangoes at 15 rupees each and bananas at 5 rupees each. Raj buys 11 mangoes and 20 bananas. How much does he spend in total?
+  answer_type: integer
+  correct_answer: 265
+  hint_1: Cost of mangoes = 11 * 15
+  hint_2: 11 * 15 = 11 * 10 + 11 * 5 = 110 + 55 = 165
+  hint_3: Cost of bananas = 20 * 5 = 100. Total = 165 + 100 = ?
+  full_solution: 11*15 + 20*5 = 165 + 100 = 265 rupees
+  skills: [word_problems, mental_math, operator_precedence]
+  points: 35
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_099
+  topic: number_power
+  module: extra_problems
+  title: Pairing to Multiply
+  difficulty: hard
+  problem_type: direct_answer
+  prompt: What is 2 * 17 * 5?
+  answer_type: integer
+  correct_answer: 170
+  hint_1: Look for pairs that make a round number.
+  hint_2: 2 * 5 = 10
+  hint_3: 10 * 17 = ?
+  full_solution: 2 * 5 * 17 = 10 * 17 = 170
+  skills: [mental_math, factors]
+  points: 25
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_100
+  topic: number_power
+  module: extra_problems
+  title: The Grand Challenge
+  difficulty: hard
+  problem_type: word_problem
+  prompt: A school has 11 classes. Each class has 29 students. Each student needs 25 pages of paper for the week. How many pages does the school need in total?
+  answer_type: integer
+  correct_answer: 7975
+  hint_1: Total students = 11 * 29 = 11 * 30 - 11 = 319
+  hint_2: Total pages = 319 * 25 = 319 * 100 / 4
+  hint_3: 31900 / 4 = 7975
+  full_solution: "11*29 = 319 students. 319*25 = 31900/4 = 7975 pages"
+  skills: [mental_math, word_problems, multi_step]
+  points: 40
+  reasoning_required: true
+  review_by: auto
+
+- id: np_extra_101
+  topic: number_power
+  module: extra_problems
+  title: 299 Times 11 Redux
+  difficulty: medium
+  problem_type: direct_answer
+  prompt: "What is 299 * 11? (This is harder than it looks — use two tricks together!)"
+  answer_type: integer
+  correct_answer: 3289
+  hint_1: 299 = 300 - 1
+  hint_2: 300 * 11 = 3300
+  hint_3: Subtract 1 * 11 from 3300.
+  full_solution: 299 * 11 = (300-1) * 11 = 3300 - 11 = 3289
+  skills: [mental_math, distributive_property]
+  points: 20
+  reasoning_required: false
+  review_by: auto
